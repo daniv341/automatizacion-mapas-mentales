@@ -1,65 +1,51 @@
-subT Diagramas Bloques
-que representa un diagrama de bloques? + relacion, causa & 9
-en que nos ayuda su uso? + funcionales, componentes & 10
-cuales son los componentes de un sistema? + alternativamente & 12
-cual es la forma mas simple de un sistema de control? + solo & 23
+subT CLASIFICACION CONTROLADORES ANALOGICOS
+segun que se clasifican los controladores analogicos? + acciones control, PI, PD & 1
+que caracteriza al controlador on off o dos posiciones? + dos posiciones, salida, entrada & 2
+que caracteriza al controlador proporcional P y a Kp? + salida proporcional, constante, ganancia & 3
+cual es la ventaja de un controlador proporcional P? + solo, parametro, ajuste & 4
+como es la salida del controlador derivativo D y KD? + proporcional, derivada, constante & 5
+como funciona el controlador integral I y que es Ki? + integral, tiempo integracion, constante & 6
+como se forma la salida en un controlador PID? + suma, proporcional, integral, derivativa & 7
+que son los controladores analogicos PD, PI y DI? + combinaciones, P, D, I & 8
+
+subT DIAGRAMAS BLOQUES
+que es un diagrama de bloques en sistemas de control? + simplificada, causa, efecto & 9
+que dos tipos de representaciones de control existen? + matematicos, graficos, grafos, ecuaciones & 10
+que tipo de representacion es la transformada laplace? + grafico, matematico, representa & 11
+que permite caracterizar un diagrama de bloques? + relaciones funcionales, comportamiento, informacion & 12, 13
+con que otro nombre se conocen componentes en bloques? + elementos, sistema & 14
 
 subT DIAGRAMA BLOQUES SIN RETROALIMENTACION
-que representa el rectangulo? + bloque, ejecuta & 13
-que representan las flechas? + direccion, flujo & 14
-como se representan la adicion y sustraccion? + circulo, signo, flechas & 15
-que es la salida en el punto suma? + suma & 16
-que entradas pueden llegar a un punto suma? + cualquier & 15
-como puedo dividir una señal? + señal, toma & 17
-porque estudiamos los malla cerrada? + retroalimentar, buscar, compararse & 18, 19
-cuando es sistema es estable? + infinito & 20
+que contiene el interior del rectangulo de un bloque? + nombre, elemento, operacion matematica & 15
+que representan las flechas en un diagrama de bloques? + direccion, unilateral, flujo senales & 16
+que es el punto suma y cual es su salida en bloques? + circulo, signos, suma algebraica & 17, 18
+que es el punto de toma en un diagrama de bloques? + multiplexor, replica, salida, retroalimentacion & 19
+por que se estudian los sistemas de malla cerrada? + estables, retroalimentar, estabilidad & 20
+que ocurre con el error en un sistema de malla abierta? + compararse, entrada, calcular error & 21
+cuando es estable un sistema respecto al error y t? + S, E, 0, infinito & 22
+que representa el diagrama de bloques como marco? + dinamico, informacion, responde, estimulos & 23
 
-subT DIAGRAMAS BLOQUES SISTEMAS CONTINUOS CON RETROALIMENTACIÓN
-que representan estos diagramas? + diferentes, conectados, relaciones & 21
-que es el diagrama de bloques en este sistema? + intervienen, etapas & 22
+subT DIAGRAMAS BLOQUES SISTEMAS CONTINUOS CON RETROALIMENTACION
+cual es la funcion de un bloque en sistemas continuos? + transformar, entrada, asignacion, analitica & 24
+como es la informacion que devuelve un bloque al salir? + distinta, salir, impacta, siguiente & 25
+
+subT DIAGRAMAS BLOQUES
+cual es la forma mas simple de un diagrama de bloques? + solo bloque, entrada, salida & 26
 
 subT TERMINOLOGIA DEL DIAGRAMA BLOQUES EN MALLA CERRADA
-como se representan las variables? + letras minusculas & 24
-que representan las letras minusculas? + tiempo, contrario & 25
-que representan las letras mayusculas? + transformadas, compleja & 26
+que letras representan variables en malla cerrada? + minusculas, simbolos, bloques & 27
+que representan las letras mayusculas en malla cerrada? + laplace, compleja s, inconsistente & 28, 29
 
 subT DEFINICIONES
-que es la planta? + sistema, proceso, cantidad & 27
-que acciones afectan a g2? + dirigidas, modificar & 28
-que es la salida controlada? + salida planta, controla & 29
-que es la trayectoria directa? + ruta, suma, salida & 30
-que son los elementos anticipativos? + trayectoria, señal control & 31
-que permiten los elementos anticipativos de control? + comparar, diferencia, calcular & 33
-que son la señal de control y la variable manipulada? + anticipativos, entrada & 35
-que es la trayectoria de retroalimentacion? + salida, suma & 36
-que calcula la trayectoria de retroalimentacion? +  error & 37
-que son los elementos de retroalimentacion? + componentes, funcional, señal & 38
-que es la entrada? + externa, especifica, ideal & 40
-que es la señal de retroalimentacion? + funcion, algebraicamente, no tiene & 42
-que representa la señal de retroalimentacion? + transformada, modificado & 44
-que es la señal actuante? + suma, retroalimentacion, igual, error & 46, 47
-que es la accion de control? + genera, actuante & 48
-cuales son los tipos de retroalimentacion? + negativa, positiva & 49, 50
-cuando decimos que la retroalimentacion es positiva? + no tiende, reducirse & 51, 52
-que es una perturbacion? + indeseable, manipulada, intermedio espuria & 53, 54, 55
-que es un muestreador? + transforma & 56
-que es un conversor A/D? + analogico & 58
-que es un conversor D/A? + digital & 59
-que es un transductor? + energia & 60
-que es el orden v? + entrada, misma, transductor & 62
-que es un sistema multivariable? + ambas & 63
-
-subT CLASIFICACIÓN CONTROLADORES ANALÓGICOS
-que es un controlador industrial? + acciones control & 1
-que es el control on-off? + dos posiciones & 2
-que es un controlador P? + salida, ganancia, ajuste & 3, 4
-que es un controlador D? + derivada, KD & 5
-que es un controlador I? + mayoria, Ki & 6
-que es un controlador PID? + suma, combinaciones & 7, 8
-
-subT OTROS SISTEMAS CONTROL
-que son los servomecanismos? + amplificada, mecanica, tiempo & 64
-que me permiten los servomecanismo? + aplificar resultado & 66
-que es un regulador? + constante, intervalo & 67
-como se llama la entrada en regulador? + punto & 68
-como se diferencian el servomecanismo y el regulador? + mantener, entrada variable & 69
+que es la planta g2 en un sistema de control? + controlado, manipular, habitacion & 30, 31
+que es la salida controlada c en un sistema de control? + variable salida, planta, controla & 32
+que es la trayectoria directa en malla cerrada? + punto suma, c, abierto & 33, 34
+que son los elementos anticipativos y ejemplos? + senal control, controladores, compensadores & 35, 36
+que funcion cumplen el comparador y el controlador? + error, accion control, actuador & 37
+que es el actuador o elemento final de control? + ejecuta, fisicamente, planta, estado & 38
+que es la senal de control u o variable manipulada m? + salida, g1, entrada, planta & 39
+que es la trayectoria de retroalimentacion y que hace? + salida, suma, error, cerrado & 40, 41, 42
+que son los elementos de retroalimentacion y ejemplos? + relacion, b, c, sensores & 43, 44
+que es la entrada de referencia r y que representa? + externa, ordenar, comportamiento ideal & 45, 46
+que es la senal de retroalimentacion primaria b? + algebraicamente, error, malla abierta & 47, 48
+cual es la relacion entre retro

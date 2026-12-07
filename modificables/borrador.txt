@@ -1,310 +1,185 @@
-== RUTA 1 a 15 - CONCEPTO E INTERPRETACIÓN DEL LUGAR RAÍCES ===
-
-imP Es 1 método gráfico
-cuR si bien nosotros luego
-cuR para hacer determinados ejercicios
-cuR vamos a tener que resolverlo
-cuR en forma analítica
-
-imP Me permite determinar
-imP con exactitud cuán estable o inestable es sistema
-imP ubicando dentro del espacio complejos
-imP ya sea en cuadrante dos y tres,
-imP ubicación física polos
-imP y ya directamente ubicación física real
-imP no relativa a izquierda
-
-comP Sino decir físicamente
-comP polos están ubicados acá
-*comP por lo tanto sistema
-
-+comP es estable
-
-+comP es poco estable
-
-+comP es muy estable o
-
-+comP es inestable
-
-comP Puedo ubicar polo lazo cerrado,
-comP variando 1 parámetro función transferencia lazo abierto y
-comP parámetros respuesta transitoria
-comP que eran tres:
-comP K, ζ y ωn,
-comP y su modificación
-comP repercute en ubicación
-comP polos función transferencia lazo cerrado
-
-textS en principio
-imP Estrictamente, normalmente y solamente
-imP K es que me permite
-imP modificar posición polos lazo cerrado,
-imP que es parámetro más significativo,
-imP tiene una relación
-imP con todos demás parámetros
-
-comP También puedo variar tipo respuesta
-comP que tenga variando K
-comP podría hacer sobreamortiguado
-comP si consigo polos reales,
-comP críticamente amortiguado
-comP si consigo polos múltiples,
-comP subamortiguado
-comP si consigo polos complejos
-
-caR También es importante
-caR obtener estabilidad requerida
-caR en función variación K
-
-== LUGAR RAÍCES PARA SISTEMAS 2º ORDEN y POLOS DOMINANTES (sin equivalente en TXT - después RUTA 15) ===
-
-comP Todo sistema segundo orden
-comP es susceptible a ser reducido
-comP a uno segundo orden,
-comP decimos eso por concepto
-comP polos dominantes
-imP polo dominante es que más cerca del origen
-imP (o eje imaginario en caso de
-imP polos con parte imaginaria)
-imP se encuentra y
-imP determina estabilidad o
-imP inestabilidad
-imP del sistema,
-imP mientras más cerca
-imP más dominantes son
-
-comP Si hay una dominancia razonable
-comP puedo ir eliminando polos
-comP siempre y cuando relación del polo
-comP más cercano al origen
-comP con más lejano en su parte real
-comP sea 5 veces más grande
-comP (o próximo a 5),
-comP al eliminar estos polos
-comP simulo 1 sistema
-comP que se comporta similar al original
-comP pero no es mismo
-
-imP Si P(s) no es estable entrada no importa,
-imP será 1 sistema inestable
-imP y(t) será inestable
-
-== RUTA 32 a 37 - REGLA 2: RAMAS DEL LUGAR RAÍCES ===
-
-caR las ramas se ubican
-caR entre elementos
-caR (polos y ceros lazo abierto,
-caR también cuenta infinito,
-caR pero este
-caR no es 1 elemento como tal)
-
-imP Posible ubicación polos lazo cerrado
-imP está sobre ramas,
-imP solo sobre eje real
-
-== RUTA 44 a 47 - REGLA 4: ASÍNTOTAS ===
-
-imP Asíntotas:
-*deF es límite
-
-+@deF físico y
-
-+@deF gráfico
-
-$deF proyección del lugar raíces
-deF hacia plano complejo,
-deF idea es calcular
-deF donde está limitado lugar
-deF en plano complejo
-
-*deF σa es punto
-
-+deF donde asíntota corta al eje real y
-
-+deF también cantidad asíntotas
-deF que se proyectan desde eje real
-deF hacía plano complejo
-
-deF el ángulo
-deF es cómo se proyectan asíntotas
-deF sobre eje imaginario,
-deF también es cantidad asíntotas
-deF que se proyectan
-deF hacia eje imaginario
-
-comP Si ángulo asíntotas se acerca a 0,
-comP entonces asíntotas
-comP cortan al eje complejo
-comP en algún punto,
-comP si eso ocurre
-comP sistema es inestable
-comP (o tienen parte inestables)
-
-== RUTA 48 a 51 - REGLA 5: PUNTOS RUPTURA ===
-
-imP Punto ruptura:
-deF es punto proyección del lugar raíces
-deF hacia plano complejo o
-deF también se puede decir
-deF que es ubicación geométrica
-deF polos complejos
-
-cuR el punto ruptura también
-cuR es 1 polo propiamente real,
-cuR solo en sistemas 2do orden
-cuR sigma a y punto ruptura
-cuR pueden ser iguales,
-cuR en orden superior
-cuR ya no se cumple esto
-
-comP Un sistema 2do orden jamás
-comP pierde 1 polo
-comP (Siempre tendrá dos,
-comP si no no sería 2do orden),
-comP sin embargo
-comP si 1 polo está muy lejos del origen y
-comP por teoría dominancia
-comP yo tengo permiso borrarlo
-
-cuR No conocemos una técnica
-cuR para alejar polos del origen y
-cuR volverlos despreciables
-cuR (o sea moverlos 5 veces más lejos
-cuR del dominante)
-
-deF el punto ruptura
-deF es último punto o polo
-deF donde existen polos reales,
-deF entonces polos se proyectan
-deF hacia plano complejos,
-
-comP K determina posición física del polo,
-comP y posición física del polo
-comP está relacionada
-comP con una única K,
-comP es decir
-comP ambas son biunívocas,
-comP ahí es que se usa fórmula K en paso 4
-
-imP En punto ruptura sistema
-imP tiene comportamiento críticamente amortiguado,
-*comP para valores K
-
-+@comP mayores o
-
-+@comP menores
-
-$comP al valor ganancia
-comP en dicho punto (el ruptura)
-*comP yo tengo 2 posibilidades,
-
-+comP sobreamortiguado o
-
-+comP subamortiguado
-
-== RUTA 56 a 59 - REGLA 7: CRUCE DEL LUGAR RAÍCES CON EL EJE IMAGINARIO ===
-
-caR Para que sea marginalmente estable
-caR entonces 1 elemento primera fila
-caR debe ser 0,
-caR si llegara a estar K
-caR en algún elemento primera fila,
-caR entonces K
-caR no puede ser igual a 0,
-caR se debe descartarlos
-caR y tomar valor
-caR que sea positivo
-
-cuR K puede ser 0 analiticamente
-cuR pero no conceptualmente
-
-comP Si llegara a haber 1 K en primera fila y
-comP este fuera igual a M (M>0)
-comP en M
-comP sistema es marginalmente estable,
-comP para mayor que M
-comP es inestable
-
-== RUTA 16 a 18 y 60 a 63 - REGLA 8: CORROBORAR LUGAR CON 1 PUNTO PRUEBA - condiciones ángulo y magnitud (Regla Nº6 en Word) ===
-
-*imP Se usa
-
-+@imP condicion angulo y
-
-+@imP condición magnitud,
-
-$imP si se cumple una
-imP pero no otra
-imP entonces punto no pertenece,
-imP deben cumplirse 2 condiciones
-
-imP condicion angulo:
-deF basicamente diferencia angulos ceros y polos
-deF debe ser multiplo 180 grados
-
-comP aparte condicion angulo
-comP se debe calcular modulo
-comP (para positivizarlo)
-comP GH = 1
-comP reemplazando K en formula,
-comP para ese valor que te dea K,
-comP menor a ese valor
-comP se generan polos reales pero
-comP para valores mayores al K del punto ruptura
-comP se generan polos complejos
-
-imP ENTONCES PODEMOS DECIR QUE
-imP PARA VALORES MAYORES AL K DEL PUNTO RUPTURA
-imP ES SUBAMORTIGUADO(genero polos complejos)
-imP PARA VALORES IGUAL AL K DEL PUNTO RUPTURA
-imP ES CRITICAMENTE AMORTIGUADO (genero polos multiples)
-imP Y PARA VALORES MENORES AL K DEL PUNTO RUPTURA
-imP ES SOBREAMORTIGUADO(genero polos reales)
-imP ESTE ANALISIS ES IMPORTANTE,
-imP ES PARA SISTEMAS SEGUNDO ORDEN
-
-== ANÁLISIS DEL LUGAR RAÍCES (sin equivalente en TXT - después RUTA 76) ===
-
-imP K se relaciona
-imP con todos parametros,
-*imP osea con K
-
-+@imP puedo tener omega n omega d zeta y
-
-+@imP con esos tp tc etc,
-
-$imP K es raiz para obtener todos ellos
-
-deF la formula P(s)
-deF para 1 sistema sobreamortiguado
-deF tiene forma general k/ (s&s1)&(s&s2)
-
-deF la formula P(s)
-deF para 1 sistema criticamente amortiguado
-deF tiene forma general k/ (s&s1)2
-
-deF omega d
-deF es componente imaginaria
-deF del numero complejo
-
-caR a medida que nos acercamos al punto ruptura
-caR zeta sigue siendo mayor que 1
-caR pero va disminuyendo valor
-
-cuR K es inversamente proporcional a zeta,
-cuR si bien
-cuR estas identidades son particulares
-cuR cuando polos son 0 y -1,
-cuR podemos obtenerlas particularizando
-cuR para valor K y b
-cuR (b ecuacion cuadratica (a & b & c))
-
-pasoS para obtener zeta
-pasoS (que es coseno phi)
-pasoS primero debo sacar que phi
-pasoS es arcotangente
-pasoS del cateto opuesto
-pasoS sobre cateto adyacente,
-pasoS una vez obtenido ese valor
-pasoS recien saco zeta
-pasoS por coseno phi
+imP Representación sistemas control
+
+imP hay 2 tipos representaciones sistemas control,
+imP modelos matemáticos y
+imP gráficos
+
+imP los matemáticos
+imP son ecuaciones diferenciales,
+
+imP los gráficos
+imP son grafos dirigidos y
+imP diagramas en bloques
+
+cuR las transformadas laplace
+cuR puede ser gráfico o matemático
+cuR según como se representa
+cuR sistema control
+
+imP Diagramas en bloques
+
+deF los diagramas en bloque
+deF es 1 marco conceptual dinámico
+deF del sistema,
+deF fluir información,
+deF no elementos constitutivos,
+*deF sino
+
++deF cómo responde o
+
++deF reacciona a estímulos
+
+comP al aplicar transformada laplace
+comP en una función tiempo
+comP estoy llevando al plano complejo
+comP y pasa a ser mayúscula,
+imP si mezclo letras
+imP diagrama
+imP será inconsistente
+
+imP Elementos del diagrama en bloques
+
+imP Bloque:
+imP bloque(todavía no se llama planta)
+imP es encargado transformar
+imP todo aquello tiene consignado
+imP como entrada
+imP (como propia entrada o
+imP salida 1 bloque previo)
+*caR usa operación
+
++@caR asignación o
+
++@caR transformación
+
+$caR que tenga en su interior
+*ejeM (como
+
++ejeM una asignación valor o
+
++ejeM transformación analitica)
+
+comP la información
+comP que me devuelven bloques
+comP es completamente distinta
+comP al salir
+comP e impacta
+comP en bloque siguiente
+
+imP Punto toma:
+imP es 1 multiplexor
+imP (puede multiplexar
+imP una entrada y
+imP una salida),
+imP toma una entrada y
+imP réplica N veces
+imP para que pueda ser entrada también
+imP para otros sistemas,
+caR en sistema control
+caR usamos para
+caR multiplexar salida y unirla
+caR a nuestro lazo retroalimentación
+
+imP Planta:
+imP es elemento que contiene
+imP a variable que quiero manipular
+ejeM (ejemplo 1 aire acondicionado
+ejeM en una habitación,
+ejeM planta seria habitacion)
+comP todas mis acciones
+comP estan dirigidas a
+comP modificar variable contenida
+
+imP Elementos anticipativos y finales control:
+cuR normalmente estan representados
+cuR por 1 solo bloque
+
+imP Comparador y Controlador:
+imP es que calcula error,
+imP que es diferencia
+imP entre que tengo y que quiero
+imP obtener,
+caR estos son encargados
+caR generar acción control y
+caR le ordenan al actuador
+caR que la ejerza
+
+imP Actuador:
+imP actuador(o elemento final control)
+imP es que ejecuta
+*imP dicha acción físicamente
+
++@imP para que impacte en planta y
+
++@imP cambie estado del sistema
+
+$imP tal forma que
+imP salida tienda a entrada
+
+imP Trayectorias y lazos:
+deF trayectoria directa
+deF no contempla lazo retroalimentación
+comP (es 1 lazo abierto
+comP si solo tomas esa parte)
+
+*deF la trayectoria retroalimentación
+
++@comP (necesito trayectoria directa y
+
++@comP retroalimentación
+
+$comP para formar 1 lazo cerrado)
+
+imP Cálculo del error y señal actuante:
+imP error siempre lo calcula
+imP elementos anticipativos,
+cuR señal actuante
+cuR es solamente esquemático
+
+imP Retroalimentación y señal salida:
+comP retroalimentación b y salida c
+comP son exactamente mismo,
+comP solo que b
+comP es relación existente
+comP entre c y elemento retroalimentación h,
+comP b es transformado por h,
+comP no cambia señal ni tipo,
+comP es 1 valor modificado en lectura,
+comP si bien cambia su letra por b
+comP solo quiere decir
+comP que ya fue leída por h
+
+imP Retroalimentación negativa vs. positiva:
+deF si signo en punto suma
+deF es -
+deF es retroalimentación negativa o sustractivo,
+deF si es +
+deF es sumativo y
+deF es 1 lazo control inestable,
+deF se suma error en vez restarse
+imP (NO DEBE CONFUNDIRSE
+imP CON ÉL +- EN FUNCIÓN TRANSFERENCIA,
+imP es reversa que considera de lo que
+imP diagrama bloques)
+
+imP Sensor y Transmisor:
+deF sensor(elemento primario medición)
+deF mide variable física,
+deF transmisor(elemento secundario)
+deF mide y transforma
+deF (posee 1 transductor incorporado)
+
+imP Señal referencia (v):
+imP orden v es como señal referencia
+imP antes ser convertida
+imP por transductor
+
+imP Servomecanismo:
+*imP servomecanismo son
+
++@imP amplificadores señal o
+
++@imP resultado final en corrección
+
+$ejeM (direccion hidraulica o
+ejeM gato hidraulico)

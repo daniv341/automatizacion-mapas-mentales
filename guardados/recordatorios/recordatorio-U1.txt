@@ -1,72 +1,77 @@
-subT definiciones
-Que es un sistema? + unidad completa & 1
-Que es el control? + asegurar & 2
-Que es un sistema de control? + dirigen & 4
-Que es una entrada? + estimulo & 7
-Que es una salida? + respuesta real, diferentes & 8, 9
-Cual es el proposito de un sistema de control? + identificar, naturaleza & 12
-Que es un subsistema de control? + internas & 13
+subT DEFINICIONES
+que es un sistema segun sus componentes fisicos? + ordenamiento, unidad, completa & 1
+como se define el control respecto a las actividades? + reales, ajusten, planificadas & 2
+que metodo natural busca formalizar el control? + mirar, corregir, formalizar & 3
+que hace un sistema de control sobre si mismo u otro? + mandan, dirigen, regulan & 5
+con que fin trabajan las partes de un sistema? + respuesta, expectativas, consigna & 6
+quien determina las condiciones normales de un sistema? + disenador, condiciones normales & 7
+que es la entrada en un sistema de control? + estimulo, energia externa, respuesta & 8
+que es la salida en un sistema de control? + respuesta real, obtiene & 9
+que formas pueden tomar entradas y salidas de control? + variables fisicas, abstractas, referencia & 10, 11
+cuales son los propositos del sistema de control? + definir, entrada, salida, componentes & 12, 13
+que es un subsistema de control y que son sus variables? + dentro, variables internas, mayor & 14
+que nos permite determinar la teoria de control? + estrategias, decision, grado, resultado & 15
 
-subT ancho de banda
-Que es el ancho de banda? + medida & 14
-Cual es la capacidad que se asocia a el? + capacidad, analogico & 15
-Como funciona en malla abierta y cerrada? + filtro, estable & 16, 17
+subT ANCHO DE BANDA
+que mide el ancho de banda en un sistema analogico? + frecuencia, capacidad, filtrar, variaciones & 16, 17
+que ocurre con el ancho de banda en una malla abierta? + capacidad filtro, perturbar, salida & 18
+como actua un lazo cerrado ante variaciones de entrada? + filtrarlas, estable & 19
 
-subT tipos sistemas control segun naturaleza
-Que define a un sistema de control natural? + dedo & 19
-Que define a un sistema de control artificial? + calentador & 20
-Que define a un sistema de control mixto? + conduciendo & 21
+subT TIPOS SISTEMAS CONTROL SEGUN NATURALEZA
+que son los sistemas de control naturales y ejemplos? + naturaleza, senalar, transpiracion & 20
+que son los sistemas de control artificiales y ejemplos? + humano, calentador, horno, interruptor & 21
+que es un sistema de control mixto y cual es un ejemplo? + hombre, artificial, conduciendo, automovil & 22
 
-subT importancia del control
-Como ayuda a los objetivos? + objetivos & 22
-A que se aplica? + aplica todo & 23
-Que determina y analiza? + causas, desviaciones & 24
-Que impacto economico o de eficiencia genera? + reduce, ahorra & 25
+subT IMPORTANCIA DEL CONTROL
+como ayuda el control a alcanzar los objetivos? + medidas, corregir, actividades & 23
+a que elementos se aplica el control por su importancia? + cosas, personas, actos & 24
+como evita el control que se repitan desviaciones? + determina, analiza, causas, desviaciones & 25
+que beneficios genera el control al evitar errores? + reduce costos, ahorra tiempo & 26
 
-subT tipos sistemas control segun malla
-Que los distingue? + accion control, movimiento, energia & 26, 27
+subT TIPOS SISTEMAS CONTROL SEGUN MALLA
+que determina los tipos segun malla y que es esa accion? + accion control, activar, energia & 27, 28
 
-subT malla abierta
-Que no tiene? + salida, efecto, medir & 28, 29
+subT MALLA ABIERTA
+que caracteriza a un sistema de control de malla abierta? + salida, efecto, accion control & 29
+que falta en malla abierta para comparar salida y entrada? + retroalimentacion, referencia, medir & 30
+cual es el punto de falla en un sistema de malla abierta? + falta sensor, condiciones ideales & 31
+que ocurre con el error en sistemas de lazo abierto? + autocorrigen, error permanente, sensor & 32
 
-subT caracteristicas malla abierta
-Como se determina la condicion de entrada? + entrada, condicion & 31
-De que depende su exactitud? + depende calibracion & 32
-Que es calibrar? + establecer, relacion & 33
-Como responde ante perturbaciones o variaciones? + no adapta cambios & 34
-Que se necesita conocer para su operacion? + conocer relacion, no perturbaciones & 35, 36
-De que factor externo depende la accion? + depende criterio & 37
-Que es un punto de falla? + falta, iniciales & 30
+subT CARACTERISTICAS MALLA ABIERTA
+que corresponde a cada entrada en malla abierta? + condicion, operacion, establecida & 33
+de que dependen los sistemas de malla abierta y ejemplo? + calibracion, medicion, calefon & 34
+que significa calibrar en un sistema de malla abierta? + establecer, relacion, exactitud & 35
+que pasa en malla abierta en presencia de perturbaciones? + no cumple, funcion, cambios & 36
+cuando se debe usar un sistema de malla abierta? + conoce relacion, perturbaciones, exactitud & 37, 38
+de que factor humano depende la malla abierta? + criterio, estimacion, hombre & 39
 
-subT malla cerrada
-En que se diferencian? + depende salida & 38
-Que es la retroalimentacion? + propiedad, comparar & 39
-Que implica un lazo cerrado? + uso, reducir & 40
-Cuando decimos que hay retroalimentacion? + existe, secuencia, variables & 41
+subT MALLA CERRADA
+como corrige el error un sistema de malla cerrada? + retroalimentacion, sensor, feedback & 40
+que es la retroalimentacion o feedback en malla cerrada? + mirar salida, incorporarla, entrada & 41
+cuando se dice que hay retroalimentacion en un sistema? + secuencia cerrada, causa, efecto & 42
 
-subT caracteristicas malla cerrada
-Como influye la malla cerrada en la exactitud? + exactitud & 32
-Que ocurre con la razon o sensibilidad? + razon & 43
-Como se ve afectado el ancho de banda? + ancho banda & 44
+subT CARACTERISTICAS MALLA CERRADA
+cuales son las tres caracteristicas de la malla cerrada? + exactitud, sensibilidad, ancho banda & 43, 44, 45
 
-subT tipos sistemas control segun su senal
-Que es una señal en control? + funcion, t & 45
-Que es una señal analogica? + continuum & 46
-Que es una señal digital? + discretos & 48
-Que es el overclocking? + aumentar, reducir, frecuencia & 50, 51
+subT TIPOS SISTEMAS CONTROL SEGUN SU SENAL
+como se definen las senales en un sistema de control? + funciones, variable independiente, tiempo & 46
+que es una senal analogica y que otros nombres recibe? + continuum, continua, datos continuos & 47, 48
+que es una senal digital y que otros nombres recibe? + instantes discretos, discreta, muestreados & 49, 50
+que es el overclocking en muestreo y cual es su contra? + frecuencia, tiempos muertos, volumen & 51, 52
+para que usan sensores los sistemas de control? + determinar, estado actual & 53
 
-subT otras definiciones
-Cual es el objetivo de la ingenieria de control? + analisis, diseño & 52
-Que es el analisis en control? + investigacion & 53
-Que es el diseño en control? + ordenamiento, tarea & 54
-Que es el diseño por analisis? + modificar, existente & 54
-Que es el diseño por sintesis? + definir, especificaciones & 55
+subT OTRAS DEFINICIONES
+en que consiste la ingenieria de sistemas de control? + analisis, diseno, configuraciones & 54
+que es el analisis en ingenieria de sistemas de control? + investigacion, propiedades, existente & 55
+que es el diseno y el diseno por analisis en control? + eleccion, componentes, modificar, existente & 56
+como se efectua el diseno por sintesis en control? + definir, forma, especificaciones & 57
+que es la accion de control y a que es proporcional? + energia, modificar, proporcional, error & 58
+como se define el error en un sistema de control? + diferencia, valor deseado, real & 59
+cuando es estable un sistema de control segun el error? + error, igual, 0, autocorrige & 60
 
-subT modelos o representaciones sistemas control
-Como los resuelvo? + especificar, analisis & 56
+subT MODELOS O REPRESENTACIONES SISTEMAS CONTROL
+que se debe describir para resolver problemas de control? + configuracion, componentes, analisis, diseno & 61
 
-subT modelos representativos
-Que modelo define la relacion cuantitativa y matematica? + relacion cuantitativa, aplicacion, complejidad & 57
-Que modelo utiliza diagramas de bloques? + diagrama & 59
-Que modelo utiliza grafos de flujo de señal? + grafos & 60
-
+subT MODELOS REPRESENTATIVOS
+cuando se usan los modelos matematicos y de que dependen? + cuantitativas, area aplicacion, complejidad & 62, 63
+que modelos representativos existen ademas del matematico? + diagramas bloques, grafos flujos & 64, 65

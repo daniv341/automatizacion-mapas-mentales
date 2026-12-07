@@ -1,19 +1,28 @@
+temaP Sistemas Control
+
 subT DEFINICIONES
-imP SISTEMAS
+SISTEMAS
 Ordenamiento componentes físicos,
 unidos o
 relacionados
 tal manera
-que forman ydeF o actúan
+que forman y/o actúan
 como una unidad completa
 
-imP CONTROL
+CONTROL
 Proceso para asegurar
 que actividades reales
 se ajusten a
 actividades planificadas
 
-imP SISTEMAS CONTROL
+comportamiento algo
+esté de acuerdo a consignas
+preestablecidas y
+corroborar
+que se comporta
+según proyectado
+
+SISTEMAS CONTROL
 Es 1 ordenamiento componentes físicos
 unidos o
 relacionados
@@ -23,7 +32,22 @@ dirigen o
 regulan
 al mismo sistema o a otro
 
-imP ENTRADA
+En general,
+objetivo
+1 sistema control
+es controlar salidas
+en alguna forma precisa
+mediante
+entradas y
+a través elementos
+del sistema control
+
+el objetivo es
+conseguir y
+mantener
+una consigna previamente establecida
+
+ENTRADA
 estímulo o
 excitación
 que se aplica
@@ -34,12 +58,12 @@ con fin producir,
 una respuesta específica
 del sistema control
 
-imP SALIDA
+SALIDA
 Es respuesta real
 que se obtiene
 1 sistema control
 
-cuR Puede ser o no igual
+Puede ser o no igual
 a respuesta implícita
 especificada por entrada,
 entradas y
@@ -47,7 +71,7 @@ salidas
 pueden tener
 muchas formas diferentes
 
-ejeM por ej pueden ser
+por ej pueden ser
 variables físicas o
 cantidades más abstractas
 tales como
@@ -56,12 +80,12 @@ ajuste o
 deseados
 para salida del sistema control
 
-imP PROPÓSITOS DEL SISTEMA CONTROL
+PROPÓSITOS DEL SISTEMA CONTROL
 Identificar o
 definir
 entrada y salida
 
-cuR Si se dan
+Si se dan
 entrada y salida,
 es posible
 identificar
@@ -69,7 +93,7 @@ delinear o
 definir
 naturaleza componentes
 
-imP SUBSISTEMA CONTROL
+SUBSISTEMA CONTROL
 Un Subsistema Control
 es 1 Sistema Control
 que se encuentra
@@ -79,41 +103,70 @@ entradas y salidas
 son variables internas
 del Sistema Control mayor
 
-imP ANCHO BANDA
+subT ANCHO DE BANDA
 es una medida frecuencia
 que bien responde o
 filtra
 las variaciones señal entrada
 
+es capacidad
+que tiene 1 sistema analógico
+para filtrar variaciones
+en señal entrada
+
+Una malla abierta
+no tiene capacidad filtro,
+por lo tanto,
+cualquier entrada
+puede perturbar salida
+
+Un lazo cerrado
+puede tener muchas variaciones entrada y
+filtrarlas forma tal
+que sistema
+siga siendo estable
+
+Es capacidad que tiene
+filtrar 'basura'
+
 subT TIPOS SISTEMAS CONTROL segun Naturaleza
-deF Naturales
-ejeM señalar 1 objeto con dedo,
+Naturales
+Procesos y
+mecanismos
+que ocurren en naturaleza
+señalar 1 objeto con dedo,
 transpiración
 
-deF Artificiales
-ejeM Calentador
+Artificiales
+todos aquellos que son creados
+por humano
+Calentador
 horno termostático (calefactor),
 interruptor eléctrico
 
-deF Mixto
-ejeM Un hombre conduciendo 1 automóvil
+Mixto
+donde hombre y
+sistema control artificial
+trabajan
+para una respuesta determinada
+Un hombre conduciendo 1 automóvil
 
 subT Importancia del Control
-nuM 1
-caR Establece medidas
+1
+Establece medidas
 para corregir actividades,
 tal forma
 que se alcancen objetivos
 exitosamente
 
-nuM 2
-imP Se aplica a todo:
+2
+Se aplica a todo:
 a cosas,
 a personas y
 a actos
 
-nuM 3
-caR Determina y
+3
+Determina y
 analiza
 rápidamente causas
 que pueden originar desviaciones
@@ -121,13 +174,13 @@ para que no vuelvan
 a presentarse
 en futuro
 
-nuM 4
-cuR Reduce costos y
+4
+Reduce costos y
 ahorra tiempo
 al evitar errores
 
 subT TIPOS SISTEMAS CONTROL segun Malla
-deF distinción se determina
+distinción se determina
 mediante acción control
 (es cantidad responsable
 activar sistema
@@ -137,55 +190,75 @@ cambio,
 movimiento o
 actividad
 
-imP MALLA ABIERTA
+Magnitud energía
+que le doy al sistema
+para que corrija su error
+
+subT MALLA ABIERTA
 sistemas control
 en donde salida
 no tiene efecto
 sobre acción control
 <imagen>
 
-subT MALLA ABIERTA
-deF No existe acción retroalimentación,
+No existe acción retroalimentación,
 para comparar señal salida
 con entrada referencia,
 por tanto,
 es necesario
 medir variable salida
 
-subT Caracteristicas
-nuM a
-caR Para cada entrada referencia
+Punto Falla:
+falta sensor obliga a
+que sistema
+dependa condiciones ideales
+
+subT Caracteristicas Malla abierta
+a
+Para cada entrada referencia
 corresponde una condición
 de operación establecida
 
-nuM b
-caR exactitud del sistema
+b
+exactitud del sistema
 depende calibración
 del elemento medición
 
-nuM c
-caR En presencia perturbaciones
+Calibrar significa
+establecer o
+reestablecer
+relación entradasalida
+para obtener una exactitud deseada
+del sistema
+
+c
+En presencia perturbaciones
 no cumple su función asignada
 debido a que
 no se adapta a cambios
 
-nuM d
-caR Sólo se debe usar
+d
+Sólo se debe usar
 cuando se conoce relación
 entre entrada y salida
 del sistema, y
+
 si no hay perturbaciones
 ni internas
 ni externas
+Cualquier perturbación externa
+(suciedad
+cambio voltaje
+humedad)
+destruye exactitud
 
-nuM e
-caR Generalmente depende
+e
+Generalmente depende
 del criterio y
 estimación
 del hombre
 
-subT TIPOS SISTEMAS CONTROL segun Malla
-imP MALLA CERRADA
+subT MALLA CERRADA
 Son aquellos
 en que acción control
 depende alguna manera,
@@ -194,8 +267,7 @@ generalmente llamados,
 sistemas control retroalimentados
 <imagen>
 
-subT MALLA CERRADA
-imP RETROALIMENTACION
+RETROALIMENTACION
 Es propiedad 1 sistema malla cerrada
 que permite
 que salida se compare
@@ -206,65 +278,87 @@ como una función
 entrada y
 salida
 
-subT Caracteristicas
-nuM a
-caR Aumento exactitud
+el término control en lazo cerrado
+siempre implica
+uso una acción control retroalimentado
+para reducir error del sistema
+
+se dice
+que hay retroalimentación en 1
+sistema
+cuando existe una secuencia cerrada relaciones
+causa y
+efecto
+entre variables del sistema
+
+subT Caracteristicas Malla Cerrada
+a
+Aumento exactitud
 (habilidad para reproducir
 entrada fielmente)
 
-nuM b
-caR Sensibilidad reducida
+b
+Sensibilidad reducida
 en la razón(division)
 salida a entrada
 frente a variaciones
 en características del sistema
 
-nuM c
-caR Ancho banda aumentado
+c
+Ancho banda aumentado
 
 subT TIPOS SISTEMAS CONTROL segun su Señal
-deF señales en 1 sistema control
+señales en 1 sistema control
 son funciones
 alguna variable independiente,
 usualmente tiempo,
 denotada por t
 
-imP SEÑAL ANALÓGICA:
+SEÑAL ANALÓGICA:
 Una señal dependiente
 1 continuum valores
 variable independiente t
 
-deF se llama
+se llama
 señal continua en tiempo o
 señal datos continuos o
 señal analógica
 
-imP SEÑAL DIGITAL:
+SEÑAL DIGITAL:
 Una señal
 definida o
 interés solamente
 en instantes discretos
 variable independiente t
 
-deF se llama
+se llama
 señal discreta en tiempo,
 datos discretos,
 datos muestreados o digital
 
+Overclocking:
+Es intento
+aumentar frecuencia muestreo
+para reducir tiempos muertos
+
+Sin embargo,
+a mayor frecuencia,
+mayor es volumen datos
+
 subT OTRAS DEFINICIONES
-imP OBJETIVO INGENIERIA SISTEMAS CONTROL
+OBJETIVO INGENIERIA SISTEMAS CONTROL
 ingeniería sistemas control
 consiste
 en análisis y
 diseño
 configuraciones sistemas control
 
-nuM a
-deF análisis es investigación
+a
+análisis es investigación
 propiedades 1 sistema existente
 
-nuM b
-deF diseño es
+b
+diseño es
 elección y
 ordenamiento
 componentes del sistema
@@ -272,20 +366,20 @@ para desempeñar
 una tarea específica
 Existen dos métodos
 para diseño:
-caR Diseño por Análisis
+Diseño por Análisis
 se efectúa al modificar
 características de configuración
 1 sistema
 existente o
 estándar
 
-caR Diseño por Síntesis
+Diseño por Síntesis
 se efectua al definir
 forma del sistema
 directamente de sus especificaciones
 
 subT MODELOS O REPRESENTACIONES SISTEMAS CONTROL
-imP Para resolver 1 problema con Sistema Control,
+Para resolver 1 problema con Sistema Control,
 se debe
 especificar o
 describir
@@ -297,23 +391,22 @@ que facilite
 análisis o
 diseño
 
-deF Modelos representativos
-nuM a
-deF Modelos Matemáticos
+subT Modelos representativos
+a
+Modelos Matemáticos
 Estos modelos son necesarios
 cuando se requieren
 relaciones cuantitativas
 
-subT Modelos representativos
-deF tambien
+tambien
 Dependen del área aplicación
 del sistema control y
 complejidad tales modelos
 varía ampliamente
 
-nuM b
-deF Diagramas Bloques
+b
+Diagramas Bloques
 
-nuM c
-deF Grafos Flujos Señales
+c
+Grafos Flujos Señales
 
