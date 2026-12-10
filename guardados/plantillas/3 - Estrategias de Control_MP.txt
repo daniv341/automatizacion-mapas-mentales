@@ -1,3 +1,5 @@
+temaP 3- Estrategias de Control
+
 subT CONCEPTO Y DEFINICION CONTROL PID
 Un Controlador PID
 (Proporcional Integral Derivativo)
@@ -8,7 +10,7 @@ desviación o
 error
 entre
 1 valor medido y
-alor que se quiere obtener
+valor que se quiere obtener
 de manera poder aplicar
 una acción correctiva
 (Acción Control)
@@ -27,12 +29,14 @@ valor Banda Proporcional
 determina reacción
 conforme
 al error actual
+<imagen>
+<imagen>
 
 Tiempo Integral
 (Acción Integral)
 Tiempo Integral
 genera una corrección proporcional
-a integral del error,
+a la integral del error,
 esto nos asegura
 que aplicando
 1 esfuerzo control suficiente,
@@ -95,14 +99,13 @@ puede evitar
 que se alcance al valor deseado
 debido a acción control
 
-subT FUNCIONAMIENTO
+subT FUNCIONAMIENTO PID
 Para correcto funcionamiento
 1 controlador PID
 que regule
 1 proceso o
 sistema
 se necesita al menos:
-
 a
 un sensor o
 un transmisor
@@ -120,14 +123,13 @@ elemento final control
 que modifique al sistema
 manera controlada
 
-PASOS
+subT PASOS PID
 1
 controlador
 lee una señal externa
 que representa valor
 que se desea alcanzar
 
-subT PASOS
 2
 Esta señal
 recibe nombre
@@ -179,9 +181,16 @@ con actuador utilizado
 subT ACCION PROPORCIONAL
 consiste en producto
 entre
+(recíproca K o G, Ganancia)
 señal error y
+como para que produzca
+que error
+en estado estacionario
+sea casi nulo
+
 Constante Proporcionalidad
 (recíproca K o G, Ganancia)
+señal error y
 como para que produzca
 que error
 en estado estacionario
@@ -211,10 +220,85 @@ alguna componente
 que contemple variación
 respecto al tiempo,
 es incluyendo y
-configurando 
-acciones
+configurando acciones
 integral y
 derivativa
+
+la ganancia mide
+cuánto amplifica controlador
+respuesta del sistema
+ante 1 cambio en señal entrada
+
+Cuanto mayor sea ganancia,
+mayor será respuesta del sistema
+ante una pequeña variación en entrada,
+que puede resultar
+en 1 control más rápido,
+pero también más susceptible a
+oscilaciones o
+inestabilidad
+
+Si k> infinito
+estrategia control
+tiende a 1 control on/off
+
+la acción proporcional
+tiene 1 inconveniente,
+que es desviación permanente variable
+una vez establecida
+con relación al punto consigna,
+denominada offset
+
+el offset
+puede reducirse
+disminuyendo banda proporcional,
+con salvedad
+que esta disminución
+no debe producir inestabilidad en proceso
+
+la ganancia (G)
+es recíproca o
+inversa
+banda proporcional (BP)
+A medida que aumento ganancia,
+disminuyo banda proporcional
+
+Definición Banda Proporcional:
+Es porcentaje del rango control
+necesario para que
+elemento final control (válvula)
+haga una carrera completa
+(0% cerrada a 100% abierta,
+o viceversa)
+
+Ganancia baja
+(Banda proporcional grande)
+la respuesta es más lenta,
+pero sistema se vuelve estable y
+se preservan elementos finales control
+para que no conmuten todo tiempo
+
+Criterio Sintonía:
+ayuda a determinar vaor ganancia
+Depende
+características físicas del sistema y
+qué tan crítica sea su sintonía
+
+Cuando usar solo Proporcional:
+Si para mí sistema error offset
+es aceptable,
+no se añade ninguna otra banda;
+acción control
+es puramente proporcional al error y
+no se busca
+1 ajuste más fino
+
+Función bandas Integral y Derivativa:
+No actúan solas
+Siempre acompañan a banda proporcional
+para realizar 1 ajuste fino y
+reducir error offset
+cuando hay una entrada brusca
 
 subT ACCION INTEGRAL
 tiene como propósito
@@ -262,6 +346,21 @@ en minutos entre repeticiones
 o su recíproca,
 repeticiones por minuto
 
+se utiliza solo
+cuando es preciso
+mantener 1 valor variable
+que iguale siempre al punto consigna
+Es decir,
+se ejecuta acción control proporcional
+luego ejecución dicha acción
+entra banda integral,
+que ejecuta acción control
+en 1 tiempo determinado
+
+la integral no funciona bien
+porque frente a perturbaciones pequeñas
+sistema se desestabiliza
+
 subT ACCION DERIVATIVA
 se manifiesta
 cuando hay 1 cambio
@@ -298,7 +397,7 @@ a señales anteriores (PI)
 Es importante
 adaptar respuesta control
 a cambios en sistema
-ya que una mayor derivativa
+ya que una mayor  accion derivativa
 corresponde
 a 1 cambio más rápido y
 controlador puede responder
@@ -308,21 +407,18 @@ Control Derivativo
 se caracteriza
 por tiempo acción derivada
 en minutos anticipo
-Cuando tiempo acción derivada
-es grande,
-hay inestabilidad en proceso
 
-Cuando tiempo acción derivada
-es pequeño
-variable oscila demasiado
-con relación
-al punto consigna
-
-tiempo óptimo
-acción derivativa
-es el que retorna a la variable
-al punto consigna
-con mínimas oscilaciones
+el control derivativo
+actúa cuando ve una rampa
+(o parabola, etc.)
+Actua siempre que variable esté cambiando,
+no actúa cuando ve una entrada escalón
+porque si bien
+hay variación
+el que actúa
+es acción proporcional y
+en siguientes instantes no hay variación
+(pendiente cero)
 
 acción derivada
 es adecuada
@@ -332,11 +428,67 @@ movimiento válvula control y
 su repercusión
 a variable controlada
 
+el problema acción derivativa
+es que reacciona
+a velocidad del cambio
+
+puede ayudar a
+disminuir Sobrepico variable
+durante arranque del proceso y
+puede emplearse en sistemas
+con tiempos retardo considerables
+porque permite una recuperación rápida variable
+después presentarse una perturbación en proceso
+
 Suele ser poco utilizada
 debido a sensibilidad
 al ruido que manifiesta y
 a complicaciones
 que ello conlleva
+
+Si sistema físico
+es muy sensible,
+1 pequeño ajuste
+(como abrir válvula apenas 1
+1% o 2% más)
+genera
+pequeñas turbulencias o
+variaciones rápidas
+
+la acción derivativa interpreta
+esas variaciones inofensivas
+como 'ruido' o
+perturbaciones graves
+
+Tiempo acción derivada:
+Es intervalo durante el cual,
+variación señal salida del controlador,
+debida a acción proporcional,
+iguala a parte variación señal
+debido a acción derivativa
+cuando se
+aplica una señal en rampa
+al instrumento
+
+Tiempo de accion derivada
+tiempo óptimo
+acción derivativa
+es el que retorna a la variable
+al punto consigna
+con mínimas oscilaciones
+
+Si es muy grande:
+variable reacciona
+con demasiada
+violencia y
+rapidez
+
+Si es muy pequeño:
+empujón es tan débil
+que no logra frenar inercia,
+permitiendo que variable
+quede oscilando demasiado tiempo alrededor consigna
+antes estabilizarse
 
 subT LIMITACIONES UN CONTROL PID
 pueden ser ineficientes
@@ -358,9 +510,9 @@ u oscile
 sobre valor del Set Point
 
 b
-es lineal
-Principalmente desempeño
+Principal desempeño
 controladores PID
+sistemas lineales
 en Sistemas No Lineales
 es variable
 
@@ -370,7 +522,7 @@ ruido
 puede afectar al sistema,
 haciendo que esas
 pequeñas variaciones,
-hagan que cambio a salida
+hagan que cambio en salida
 sea muy grande
 
 subT APLICACIONES
@@ -416,4 +568,94 @@ Lazos de Flujo
 (mantienen la cantidad de flujo dentro de
 una línea
 o tubo)
+
+subT CONCEPTOS PREVIOS
+
+Desde punto vista
+práctico y
+diseño
+no siempre
+se necesita error cero:
+1 margen error ±1% o ±2%
+es perfectamente aceptable,
+desde punto vista diseño sistema
+es estable
+
+Sistemas robustos vs muy sensibles
+Sistemas robustos:
+Admiten
+una banda integral o
+integral derivada
+ante entradas bruscas
+Sistemas muy sensibles:
+Conviene usar únicamente banda proporcional
+
+subT ELEMENTOS DE RETROALIMENTACION
+los elementos primarios
+son encargados
+medir variable física,
+pero no transmitirla al controlador
+porque estos
+leen una variable
+física o
+química
+
+el transductor
+es elemento secundario control
+que convierte señal física en
+una señal eléctrica y
+se mandan al controlador
+
+Por eso se llama
+elementos primarios,
+porque leen en variable física,
+que se encargan transmitirla
+son elementos secundarios,
+quien retroalimenta
+
+Entonces quien retroalimenta
+es elemento secundario,
+que es transductor en definitiva
+
+subT SEÑALES DE PID
+la señal 'P' (Proporcional) mueve válvula
+siguiendo fielmente
+cambios temperatura
+multiplicados por ganancia
+
+Un aumento ganancia conduce a
+una mayor acción proporcional y
+1 control más rápido
+
+la señal 'I '(integral)
+va sumando áreas diferencia
+entre variable y
+punto consigna
+repitiendo señal proporcional
+según su i
+
+Una disminución del tiempo acción integral
+(mayor cantidad repeticiones por minuto)
+proporciona
+una mayor acción integral y
+1 control más rápido
+
+la señal 'D' (derivada),
+como se dijo,
+es pendiente (tangente) descrita por variable,
+con que anticipa posición válvula en tiempo
+debido a acción proporcional
+según valor d
+(minutos anticipo).
+1 aumento del tiempo acción derivada (td)
+incrementa acción derivada y
+proporciona 1 control más rápido
+
+no es proporcional al error,
+sino a una proyección este,
+como consecuencia
+anticipar valor variable controlada
+en función evolución esta
+y por ende
+su pendiente
 

@@ -1,45 +1,61 @@
-subT DEFINICIÓN FUNCIONES TRANSFERENCIA UN SISTEMA CONTINUO
-que consideramos para FT? + continuas, define, multiplica & 1
-como se define la funcion de transferencia? + salida, entrada & 3
-que nos permite la FT? + operacional, relacionar, laplace & 4
-que es polinimio caracteristico? + denominador, respuesta, iniciales & 5
-todas las FT son expresiones algebraicas? + no todas 
-que podemos hacer si valores iniciales = 0? + conmutativa, inversa & 9
-porque consideramos condiciones iniciales = 0? + reposo, comienza & 11
-que sucede en consecuencia si valores iniciales = 0? + depende, polos, ceros & 12
-que me permite entender la FT? + dinamica, formado & 13
-que pasa si tengo sistemas con salida distinta? + distinta & 14
-que pasa si tengo sistemas con salida igual? + iguales, naturaleza & 15
-la FT brinda informacion sobre su estructura fisica? + relacionar, distintos, identicas & 17
-que puedo hacer si conozco R(s)? + excitar, estudiar & 18
+subT DEFINICION FUNCIONES TRANSFERENCIA UN SISTEMA CONTINUO
+que es la funcion transferencia de un sistema continuo? + modelo, laplace, salida, entrada & 1
+que estudia la FT en teoria de control? + comportamiento, planta, dinamica & 2
+que tipo de relacion es la funcion transferencia? + funcional, dos, transformadas, laplace & 3
+a que ecuaciones queda limitada la funcion transferencia? + ordinarias, lineales, invariantes & 4
+todas las FT son expresiones algebraicas racionales? + no, expresiones, algebraicas, racionales & 7
+como se forma la transformada de salida Y(s)? + multiplicacion, algebraica, P(s), U(s) & 8
+por que una ecuacion diferencial implica sistema dinamico? + movimiento, derivada, variacion & 9
+de que depende la salida y(t) de un sistema continuo? + polos, ceros, FT, entrada & 10
+que representan R(s), Y(s), P(s) y y(t) en FT? + FT, cada, planta, salida & 11
+que permite la expansion en fracciones parciales en FT? + polos, funcion, racional, residuos & 12
+que son las funciones singularidad en entrada r(t)? + tres, tipos, estudiar, respuesta & 13
+para que se aplica transformada laplace en sistemas? + complejas, resolverlas, inversa, condiciones & 14
+que informacion no brinda la funcion transferencia? + estructura, fisica, sistemas, distintos & 15
+que indica la salida ante una misma entrada en FT? + distinta, sistema, misma, similar & 16
+desde donde se estudia la estabilidad en un sistema? + planta, polos, denominador & 17
 
-subT PROPIEDADES FUNCIÓN TRANSFERENCIA UN SISTEMA CONTINUO
-que sucede ante impulso unitario? + iniciales, cero & 19
-que importancia tiene ec diferencial? + determinarse & 20
-que pasa si raices reales negativas? + estable & 21
-como podemos expresar la funcion? + constante, K & 22
+subT PROPIEDADES FUNCION TRANSFERENCIA UN SISTEMA CONTINUO
+cual es transformada salida ante impulso unitario en FT? + valores, iniciales, cero, P(s) & 18
+a partir de que puede determinarse la FT de un sistema? + ecuacion, diferencial, sistema & 19
+cuando es estable un sistema continuo por sus raices? + denominador, partes, reales, negativas & 20
+que expresa el valor inicial entre plano real y complejo? + inicial, real, final, complejo & 21
+que expresa el valor final entre plano real y complejo? + final, real, inicial, complejo & 22
+como obtener la salida al excitar un sistema en FT? + producto, entrada, planta & 23
+como averiguar la planta sin conocerla usando FT? + relacion, dinamica, salida, entrada & 24
+condiciona la entrada la constitucion de la planta en FT? + comportamiento, no, fisica, conceptual & 25
+desde que estado parten los sistemas en propiedades de FT? + reposo, condiciones, iniciales, cero & 26
+como se calculan polos simple, multiple y complejo en FT? + grafica, analitica, intrinseca & 27
+en que se apoya el calculo de la ganancia en FT? + estabilidad, teorema, valor final & 28
 
-subT FORMA CANÓNICA UN SISTEMA EN MALLA CERRADA
-G y H + componentes & 24
-como es la retroalimentacion respecto a los signos? + positiva, negativa & 25
-que determina C/R? + ecuacion, a partir & 26
-como puedo calcular ganancia? + estabilidad, teorema, plano & 27, 28
+subT FORMA CANONICA UN SISTEMA EN MALLA CERRADA
+que determina el denominador C/R en malla cerrada? + ecuacion, caracteristica, GH=0 & 31
+que dos conceptos calculan ganancia en malla cerrada? + estabilidad, teorema, valor final & 32
 
-subT EFP  metodo grafico - real
-que debo tener para que mi sistema sea estable? + negativos, origen & 39
-como puedo diferenciar polo entrada y un polo P(s)? + genera, pone & 40
-que pasa si X esta en origen? + inestable, origen & 41
-de que depende y(t)? + entrada & 42
-que tipos de polos hay? + simple, multiple & 38
+subT FORMULAS
+cuanto debe dar siempre el residuo del escalon? + residuo, escalon, 1 & 33
+por que son utiles los metodos graficos en control? + herramienta, exactitud, compatible, plantas & 36
 
-subT RESPUESTA EN TIEMPO
-que podemos obtener si conocemos FT lazo cerrado? + cerrado, salida, inversa & 32, 33
-los metodos graficos son utiles? + poderosa, plantas & 34
+subT TIPOS DE ENTRADAS
+por que la entrada escalon unitario es la mas agresiva? + 100%, energia, extingue, estable & 37
+como actua la entrada impulso unitario en un sistema? + 100%, desaparece, oscila, reposo & 38
+como se comporta la entrada rampa en un sistema? + recta, proporcional, poco, impactar & 39
+que tipo de entrada no genera polos en un sistema? + impulso, unitario & 40
 
-subT EFP metodo grafico
-que es una var compleja? + binomica, triangulos & 44
-que pasa si obtenemos s1 y s2? + expresar, origen & 45
-que pasa si son polos reales? + aproximan & 46
-que pasa si es imaginario puro? + inestable & 47
-que uso si no especifican R(s)? + 1/s & 48
-que debo hacer con los angulos? + siempre, radianes, suplementarios & 49, 50, 51
+subT EFP METODO GRAFICO - REAL
+donde se coloca la ganancia en EFP metodo grafico real? + segundo, cuadrante & 41
+que tres tipos de polos existen en el denominador en EFP? + simple, multiple, complejos & 42
+que condicion de polos pide estabilidad en EFP real? + negativos, R(s), Y(s), origen & 43
+por que hay un cero en origen en diagrama EFP real? + entrada, R(s), X & 44
+cuando inestabiliza un polo en origen en EFP real? + R(s), inestable, Y(s), origen & 45
+de que depende y(t) en EFP metodo grafico real? + polos, ceros, P(s), entrada & 46
+que indica el signo mas y menos en forma canonica? + mas, negativa, menos, positiva & 47
+
+subT EFP METODO GRAFICO
+como se compone forma binomica y polos en EFP grafico? + sigma, jw, imaginaria, triangulos & 49
+que implican polos reales y s imaginario puro en EFP? + estables, imaginario, puro, inestable & 51, 52
+que valor de R(s) se usa si no lo dan en EFP grafico? + 1/s & 53
+en que signo y unidad se expresan angulos en EFP grafico? + positivizados, radianes & 54
+como es la convencion de signos y angulos en EFP grafico? + antihorario, positivos, suplementarios, 180 & 55, 56
+que ocurre si sigma es mayor o igual a cero en EFP? + sistema, inestable & 57
+que es lo unico permitido en el origen en EFP grafico? + R(s), funciones, singularidad & 58

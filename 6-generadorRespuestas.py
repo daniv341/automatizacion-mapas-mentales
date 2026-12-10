@@ -1583,6 +1583,7 @@ def preguntar_accion_primera(root) -> str:
 DRAWIO_EJECUTABLES = (
     r"C:\Program Files\draw.io\draw.io.exe",
     r"C:\Program Files (x86)\draw.io\draw.io.exe",
+    r"E:\drawio\draw.io\draw.io.exe",
 )
 DRAWIO_TIMEOUT_SEG = 120   # segundos maximos de espera del export
 

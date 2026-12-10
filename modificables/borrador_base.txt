@@ -1,29 +1,43 @@
-Representación de los sistemas de control
-hay 2 tipos de representaciones de los sistemas de control, los modelos matemáticos y los gráficos
-los matemáticos son las ecuaciones diferenciales, 
-los gráficos son los grafos dirigidos y los diagramas en bloques
-las transformadas de laplace puede ser gráfico o matemático según como se representa el sistema de control
-Diagramas en bloques
-los diagramas en bloque es un marco conceptual de la dinámica del sistema, el fluir de la información, no los elementos constitutivos, sino cómo responde o reacciona a los estímulos
-al aplicar transformada de laplace en una función de tiempo la estoy llevando al plano complejo y pasa a ser mayúscula, si mezclo las letras el diagrama será inconsistente
-Elementos del diagrama en bloques
-Bloque: el bloque(todavía no se llama planta) es el encargado de transformar todo aquello tiene consignado como entrada(como la propia entrada o la salida de un bloque previo) usa la operación asignación o transformación que tenga en su interior(como una asignación de valor o transformación analitica)
-la información que me devuelven los bloques es completamente distinta al salir e impacta en el bloque siguiente
-Punto suma: todas las entradas pueden conjugarse en un punto suma, la resultante del punto de suma se puede hacer una adicion o sustraccion(esto se llama álgebra de bloques) se encarga de generar la verdadera señal de entrada al bloque
-Punto de toma: punto de toma: es un multiplexor(puede multiplexar una entrada y una salida), toma una entrada y la réplica N veces para que pueda ser entrada también para otros sistemas, en sistema de control lo usamos para multiplexar la salida y unirla a nuestro lazo de retroalimentación
-Planta: g2 es la planta es el elemento que contiene a la variable que quiero manipular(ejemplo un aire acondicionado en una habitación, la planta seria la habitacion) todas mis acciones estan dirigidas a modificar la variable contenida
-Elementos anticipativos y finales de control: g1 son los elementos anticipativos y el elementos finales de control, normalmente estan representados por 1 solo bloque
-Comparador / Controlador: el comparador o controlador es el que calcula el error, que es la diferencia entre lo que tengo y lo que quiero obtener, estos son los encargados de generar la acción de control y le orden al actuador que la ejerza
-Actuador: el actuador(o elemento final de control) es el que ejecuta dicha acción físicamente para que impacte en la planta y cambie el estado del sistema de tal forma que la salida tienda a la entrada
-Trayectorias y lazos: la trayectoria directa no contempla el lazo de retroalimentación(es un lazo abierto si solo tomas esa parte)
-la trayectoria de retroalimentación es la ruta que va desde el punto (necesito la trayectoria directa y la de retroalimentación para formar un lazo cerrado)
-Cálculo del error y señal actuante: el error siempre lo calcula los elementos anticipativos, la señal actuante es solamente esquemático
-Retroalimentación y señal de salida: la retroalimentación b y salida c son exactamente lo mismo, solo que b es la relación existente entre c y el elemento de retroalimentación h, b es transformado por h, no cambia la señal ni el tipo, es un valor modificado en lectura, si bien cambia su letra por b solo quiere decir que ya fue leída por h 
-Retroalimentación negativa vs. positiva: si el signo en el punto suma es - es retroalimentación negativa o sustractivo, si es + es sumativo y es un lazo de control inestable, se suma el error en vez de restarse(NO DEBE CONFUNDIRSE CON ÉL +- EN LA FUNCIÓN DE TRANSFERENCIA, es la reversa de lo que considera el diagrama de bloques)
-Instrumentación y componentes físicos
-Sensor y Transmisor: el sensor(elemento primario de medición) mide la variable física, el transmisor(elemento secundario) la mide y la transforma(posee un transductor incorporado)
-Señal de referencia (v): la orden v es como la señal de referencia antes de ser convertida por el transductor
-Servomecanismo: servomecanismo son amplificadores de señal o resultado final en la corrección(direccion hidraulica o gato hidraulico) 
+la función de transferencia es un relación funcional entre 2 transformadas de laplace
+la expansión de fracciones parciales me permite ver los polos y expandir esa función racional en función del cálculo de los residuos(residuos polos simples y polos múltiples)
+el valor inicial es que la función que representa a la dinámica del sistema cuando t tiende a 0 el punto inicial de mi función en el plano real es mi punto final de mi función en el plano complejo
+el valor final es que la función que representa a la dinámica del sistema cuando t tiende a 0 el punto final de mi función en el plano real es mi punto inicial de mi función en el plano complejo
+  
+r(t) es la entrada al sistema, existen 3 tipos particulares que son muy usadas, se les conoce como funciones de singularidad, se las usa para estudiar la respuesta del sistema
+Paso o escalón unitario: el paso o escalón unitario todas sus condiciones iniciales son 0, esta es la más agresiva porque le pide que alcance el 100% de la entrada en su salida, imprime el 100% de la energía y no se extingue (el 100%), si es estable a esta entrada lo sera para las otras 2 tambien y para cualquier otra
+
+Impulso unitario: impulso unitario descarga el 100% de la energía y desaparece, oscila hasta que vuelva al reposo de forma fácil
+  
+Rampa: la rampa es una línea recta que va creciendo en forma proporcional hasta entregar el 100% de la energía, lo hace de a poco, el sistema no recibirá el 100% de la energía, no es tan agresiva, no la entrega de golpe pero tampoco deja de impactar
   
 
+Polos, ceros y estabilidad
+la función de transferencia es un modelo matemático, también se puede analizar como un modelo gráfico, se trata de la transformada de laplace de la salida sobre la de entrada
+aclaración R(s) y Y(s) no son la entrada y la salida sino la función de transferencia de cada una y P(s) es la función de transferencia de la planta
+y(t) como sabemos es la salida
+aplicamos transformada de laplace para resolver ec diferenciales en el plano real , volverlas complejas, resolverlas luego volver al plano real con la transformada inversa(no se le puede aplicar a cualquier ec diferencial la transformada de laplace, hay condiciones)
+si se trata de una ec diferencial quiere decir que hay un movimiento(hay una derivada) por lo cual el sistema es dinámico debido a que hay una variación
+en teoría de control la función de transferencia es el estudio y comportamiento de la planta entendiendo la dinámica de la salida con respecto a la dinámica de la entrada, no te dice como esta conformado solamente el comportamiento
+puedo estudiar la dinámica del sistema para obtener como es la salida ya que al excitarlo con distintas entradas y ver la salida, ya se que la salida es el producto entre la entrada con la planta
+de igual forma si no tengo la planta, con su salida y su entrada yo puedo averiguarlo, ya que se que la planta es la relación de la dinámica de la salida con la entrada
+la entrada me me permite estudiar el comportamiento, pero la entrada no constituye un condicionante para la constitución física y conceptual de la planta
+el polo simple se puede calcular de forma grafica y analitica, el multiple solo de forma analitica y el complejo solo en forma gráfico, la función de transferencia es una propiedad intrínseca al sistema
+la función de transferencia solo queda limitada a ec diferenciales ordinarias, lineales, y invariantes en el tiempo
+para nosotros todos los sistemas parten desde el reposo, todas sus condiciones iniciales son iguales a 0
+si a la misma entrada tengo distinta salida el sistema es completamente distinto, pero si a la misma entrada tengo misma salida la función de transferencia es similar
 
+si la entrada es el impulso unitario entonces queda Y(s)=P(s)
+se estudia la estabilidad de los sistemas solamente desde la función de transferencia de la planta, más específicamente los polos, es decir hay que mirar su denominador
+la única posibilidad por la cual un diagrama de polos y ceros tenga un cero en el origen es porque lo genera la entrada(mejor dicho R(s) pero se suele decir que es la entrada), se la representa con una X 
+si la entrada no genera polos entonces se trata del impulso unitario
+para calcular la ganancia me llevo de la estabilidad del sistema y el teorema del valor final
+el residuo del escalón siempre debe ser 1, si no es asi, lo hiciste mal
+
+para sacar el ángulo del polo complejo
+  
+
+Representaciones y formas canónicas
+todas las formas de representar la función de transferencia
+  
+
+el signo mas en la forma canónica es retroalimentación negativa(corresponde con -b) y el signo menos es retroalimentación positiva(corresponde con +b)

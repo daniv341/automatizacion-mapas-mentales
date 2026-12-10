@@ -8,25 +8,43 @@ funciones transferencia continuas,
 para sistemas
 una sola salida
 una sola entrada y
+<imagen>
 o en notación transformada,
+<imagen>
 como
 función Transferencia P(s)
+<imagen>
 1 sistema continuo se define
 como
 aquel factor en ecuación Y(s)
 que multiplica
 a transformada entrada U(s)
 
+la FT es 1 propiedad intrínseca
+del sistema y
+no depende entrada,
+rta depende entrada,
+pero FT no
+
 función transferencia
 se define como
 transformada Laplace salida
 sobre
 transformada Laplace entrada
+<imagen>
+
+es 1 modelo matemático en sentido
+que es 1 método operacional
+que permite
+relacionar variable salida
+con variable entrada,
+mediante transformadas Laplace ecuaciones diferenciales
 
 denominador es
 Polinomio característico y
 transformada respuesta
 puede escribirse como
+<imagen>
 
 donde términos correspondientes
 a valores iniciales uk0, yk0
@@ -37,6 +55,7 @@ Transformada Laplace salida Y(s)
 en respuesta
 a una entrada U(s)
 está dada por
+<imagen>
 
 Se hace énfasis
 en que
@@ -56,11 +75,23 @@ es decir:
 Y(s) = U(s) P(s) = P(s) U(s),
 entonces
 transformada inversa es
+<imagen>
 
 Por tanto,
 respuesta tiempo y(t)
 puede determinarse
 encontrando polos P(s) U(s)
+
+las ED
+deben ser consideradas
+con condiciones iniciales
+igual a 0,
+en TC entendemos
+que sistema viene del reposo o
+sea que n condiciones iniciales
+son iguales a 0
+porque recién comienza dinámica
+desde que mido
 
 En consecuencia y(t)
 depende tanto
@@ -72,6 +103,57 @@ polos y
 ceros
 entrada
 
+lo que me da FT
+es capacidad entender dinámica del sistema,
+no cómo está formado
+(no me dice nada eso).
+Por eso
+si analizo salida
+puedo definir si FT
+son iguales o
+distintas
+
+Si tengo dos sistemas y
+aplico misma entrada y
+salida es distinta,
+FT es distinta
+
+Pero si yo a misma entrada
+tengo igual respuesta
+significa
+que FT esos sistemas
+son iguales independientemente su naturaleza,
+sin importar
+cómo están constituidos sistemas
+
+Sistemas naturaleza distinta
+pueden tener misma FT
+porque dinámica interna
+hace que se comporten
+manera similar
+
+la función transferencia
+incluye unidades necesarias
+para relacionar entrada
+con salida;
+no obstante,
+no brinda ninguna información respecto
+a estructura física del sistema
+(funciones transferencias muchos sistemas
+físicamente distintos
+pueden ser idénticas)
+
+Ahora
+si no conozco P(s) y
+conozco R(s)
+lo que puedo hacer es
+excitar a P(s)
+con R(s) y
+estudiar salida y
+obtenerla
+porque yo sé que
+P(s) es Y(s) sobre R(s)
+
 subT PROPIEDADES FUNCIÓN TRANSFERENCIA UN SISTEMA CONTINUO
 1
 Si entrada
@@ -81,6 +163,7 @@ es 1 impulso unitario,
 y todos sus valores iniciales
 son cero,
 transformada salida es P(s)
+<imagen>
 
 2
 función transferencia
@@ -113,25 +196,40 @@ Donde G y H son
 funciones Transferencia
 del Sistema Control
 componentes Sistema Control son
+<imagen>
 
 En siguientes ecuaciones,
 signo –
 se refiere a 1 sistema
 con retroalimentación positiva
 con retroalimentación negativa
+<imagen>
 se debe considerar
+<imagen>
 
 y signo +
 a 1 sistema
 con retroalimentación positiva
 con retroalimentación negativa
+<imagen>
 se debe considerar
+<imagen>
 
 denominador C/R
 determina
 ecuación característica del sistema,
 que se define
 a partir 1 ± GH=0
+<imagen>
+
+Para calcular ganancia
+usamos dos conceptos:
+concepto estabilidad y
+teorema valor final
+
+Por teorema valor final
+cuando en plano real t > ∞,
+s > cero en plano complejo
 
 subT RESPUESTA EN TIEMPO
 cómo variables estado
@@ -165,16 +263,51 @@ con que se describen plantas
 que se desean estudiar
 
 subT ganancia respuesta tiempo
+<imagen>
 
 diagrama respuesta en tiempo
+<imagen>
 
-subT EFP  metodo grafico
+subT EFP  metodo grafico - real
+<imagen>
+<imagen>
 ganancia
 acostumbra poner
 segundo 
 cuadrante
 
+Hay 3 tipos polos en denominador:
+Simple,
+Múltiple
+y complejos
+
+Para que mi sistema
+sea estable solo debo
+tener polos negativos en R(s),
+sin embargo Y(s)
+puede tener polos en origen
+
+Para diferenciar
+que polo es entrada y
+no P(s)
+a polos que genera entrada
+se le pone una X (cruz)
+
+Si polo R(s) estuviera
+donde esta X
+(polo entrada)
+ahi si seria inestable,
+Y(s) si puede tener polos en origen
+sin inestabilizar
+
+y(t) va a depender
+no solo polos y ceros P(s)
+si no también entrada
+
 subT conceptos previos
+<imagen>
+<imagen>
+<imagen>
 
 temaS POLOS COMPLEJOS
 
@@ -182,22 +315,29 @@ subT EFP metodo grafico
 variable compleja
 en forma binomica
 considera como expresion
+<imagen>
 sigma parte real
 jw 
 parte imaginaria
 sigma y w 
 numeros reales
 unidad imaginaria con propiedades
+<imagen>
 polos en grafico
 son triangulos
+<imagen>
+<imagen>
 
 obteniendo valores
 s1 s2
 podemos expresar polinomio
+<imagen>
 como
+<imagen>
 si desarrolla
 cuadrado binomio
 llegara polinomio origen
+<imagen>
 
 polos reales
 aproximan
@@ -219,7 +359,23 @@ suma cuyo
 resultado
 = 180
 
+los ángulos en sentido antihorario
+son positivos y
+en sentido horario
+negativos
+Entonces uso angulos suplementarios
+
+Si tengo 1 σ ≥ 0
+sistema es inestable
+
+lo único que puedo
+permitir en origen
+son R(s) provenientes funciones singularidad
+
 diagrama respuesta en tiempo
+<imagen>
 
 ejemplo diagrama
+<imagen>
+<imagen>
 

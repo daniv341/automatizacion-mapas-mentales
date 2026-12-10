@@ -1,185 +1,230 @@
-imP Representación sistemas control
+imP la función transferencia
+imP es 1 relación funcional
+imP entre 2 transformadas laplace
 
-imP hay 2 tipos representaciones sistemas control,
-imP modelos matemáticos y
-imP gráficos
+imP la expansión fracciones parciales
+*imP me permite
 
-imP los matemáticos
-imP son ecuaciones diferenciales,
++@imP ver polos y
 
-imP los gráficos
-imP son grafos dirigidos y
-imP diagramas en bloques
++@imP expandir
 
-cuR las transformadas laplace
-cuR puede ser gráfico o matemático
-cuR según como se representa
-cuR sistema control
+$imP esa función racional
+imP en función del cálculo residuos
+*imP (residuos
 
-imP Diagramas en bloques
++imP polos simples y
 
-deF los diagramas en bloque
-deF es 1 marco conceptual dinámico
-deF del sistema,
-deF fluir información,
-deF no elementos constitutivos,
-*deF sino
++imP polos múltiples)
 
-+deF cómo responde o
+imP el valor inicial
+imP es que función que representa
+imP a dinámica del sistema
+imP cuando t tiende a 0
+comP punto inicial mi función
+comP en plano real
+comP es mi punto final mi función
+comP en plano complejo
 
-+deF reacciona a estímulos
+imP el valor final
+imP es que función que representa
+imP a dinámica del sistema
+imP cuando t tiende a 0
+comP punto final mi función
+comP en plano real
+comP es mi punto inicial mi función
+comP en plano complejo
 
-comP al aplicar transformada laplace
-comP en una función tiempo
-comP estoy llevando al plano complejo
-comP y pasa a ser mayúscula,
-imP si mezclo letras
-imP diagrama
-imP será inconsistente
+imP r(t) es entrada al sistema,
+clasS existen 3 tipos particulares
+clasS que son muy usadas,
+deF se les conoce como
+deF funciones singularidad,
+caR se usa para estudiar
+caR respuesta del sistema
 
-imP Elementos del diagrama en bloques
+imP paso o escalón unitario
+caR todas sus condiciones iniciales
+caR son 0,
+caR esta es más agresiva
+caR porque le pide que alcance 100% entrada
+caR en su salida,
+caR imprime 100% energía y
+caR no se extingue (100%),
+*comP si es estable a esta entrada
 
-imP Bloque:
-imP bloque(todavía no se llama planta)
-imP es encargado transformar
-imP todo aquello tiene consignado
-imP como entrada
-imP (como propia entrada o
-imP salida 1 bloque previo)
-*caR usa operación
++comP sera para otras 2 tambien y
 
-+@caR asignación o
++comP para cualquier otra
 
-+@caR transformación
+imP Impulso unitario:
+deF impulso unitario descarga 100% energía y
+deF desaparece,
+caR oscila hasta que vuelva al reposo
+caR forma fácil
 
-$caR que tenga en su interior
-*ejeM (como
+imP Rampa:
+deF rampa es una línea recta
+deF que va creciendo
+deF en forma proporcional
+deF hasta entregar 100% energía,
+caR lo hace de a poco,
+caR sistema no recibirá 100% energía,
+caR no es tan agresiva,
+caR no entrega golpe
+caR pero tampoco deja de impactar
 
-+ejeM una asignación valor o
+imP la función transferencia
+imP es 1 modelo matemático,
+caR también se puede analizar
+caR como 1 modelo gráfico,
+deF se trata transformada laplace
+deF salida sobre entrada
 
-+ejeM transformación analitica)
+cuR aclaración R(s) y Y(s)
+cuR no son entrada y salida
+cuR sino función transferencia cada de una y
+cuR P(s) es función transferencia planta
 
-comP la información
-comP que me devuelven bloques
-comP es completamente distinta
-comP al salir
-comP e impacta
-comP en bloque siguiente
+deF y(t)
+deF como sabemos es salida
 
-imP Punto toma:
-imP es 1 multiplexor
-imP (puede multiplexar
-imP una entrada y
-imP una salida),
-imP toma una entrada y
-imP réplica N veces
-imP para que pueda ser entrada también
-imP para otros sistemas,
-caR en sistema control
-caR usamos para
-caR multiplexar salida y unirla
-caR a nuestro lazo retroalimentación
+comP aplicamos transformada laplace
+comP para resolver ec diferenciales
+comP en plano real,
+comP volverlas complejas,
+comP resolverlas
+comP luego volver al plano real
+comP con transformada inversa
+cuR (no se le puede aplicar
+cuR a cualquier ec diferencial transformada laplace,
+cuR hay condiciones)
 
-imP Planta:
-imP es elemento que contiene
-imP a variable que quiero manipular
-ejeM (ejemplo 1 aire acondicionado
-ejeM en una habitación,
-ejeM planta seria habitacion)
-comP todas mis acciones
-comP estan dirigidas a
-comP modificar variable contenida
+comP si se trata una ec diferencial
+comP quiere decir que hay 1 movimiento
+comP (hay una derivada)
+comP por lo cual sistema
+comP es dinámico
+comP debido a que hay una variación
 
-imP Elementos anticipativos y finales control:
-cuR normalmente estan representados
-cuR por 1 solo bloque
+imP en teoría control
+imP función transferencia
+imP es estudio y comportamiento planta
+imP entendiendo dinámica salida
+imP con respecto a dinámica entrada,
+cuR no te dice como esta conformado
+cuR solamente comportamiento
 
-imP Comparador y Controlador:
-imP es que calcula error,
-imP que es diferencia
-imP entre que tengo y que quiero
-imP obtener,
-caR estos son encargados
-caR generar acción control y
-caR le ordenan al actuador
-caR que la ejerza
+comP puedo estudiar
+comP dinámica del sistema
+comP para obtener como es salida
+*comP ya que al excitarlo
 
-imP Actuador:
-imP actuador(o elemento final control)
-imP es que ejecuta
-*imP dicha acción físicamente
++@comP con distintas entradas y
 
-+@imP para que impacte en planta y
++@comP ver salida,
 
-+@imP cambie estado del sistema
+$comP ya se que salida
+*comP es producto entre
 
-$imP tal forma que
-imP salida tienda a entrada
++comP entrada
 
-imP Trayectorias y lazos:
-deF trayectoria directa
-deF no contempla lazo retroalimentación
-comP (es 1 lazo abierto
-comP si solo tomas esa parte)
++comP con planta
 
-*deF la trayectoria retroalimentación
+comP de igual forma
+comP si no tengo planta,
+comP con su salida y su entrada
+comP yo puedo averiguarlo,
+comP ya que se que planta
+comP es relación dinámica
+comP salida
+comP con entrada
 
-+@comP (necesito trayectoria directa y
+comP la entrada me me permite
+comP estudiar comportamiento,
+comP pero entrada no constituye
+*comP 1 condicionante para
 
-+@comP retroalimentación
++comP constitución física y
 
-$comP para formar 1 lazo cerrado)
++comP conceptual planta
 
-imP Cálculo del error y señal actuante:
-imP error siempre lo calcula
-imP elementos anticipativos,
-cuR señal actuante
-cuR es solamente esquemático
+*car forma calcular
 
-imP Retroalimentación y señal salida:
-comP retroalimentación b y salida c
-comP son exactamente mismo,
-comP solo que b
-comP es relación existente
-comP entre c y elemento retroalimentación h,
-comP b es transformado por h,
-comP no cambia señal ni tipo,
-comP es 1 valor modificado en lectura,
-comP si bien cambia su letra por b
-comP solo quiere decir
-comP que ya fue leída por h
++@caR el polo simple de forma grafica y analitica,
 
-imP Retroalimentación negativa vs. positiva:
-deF si signo en punto suma
-deF es -
-deF es retroalimentación negativa o sustractivo,
-deF si es +
-deF es sumativo y
-deF es 1 lazo control inestable,
-deF se suma error en vez restarse
-imP (NO DEBE CONFUNDIRSE
-imP CON ÉL +- EN FUNCIÓN TRANSFERENCIA,
-imP es reversa que considera de lo que
-imP diagrama bloques)
++@caR multiple solo forma analitica y
 
-imP Sensor y Transmisor:
-deF sensor(elemento primario medición)
-deF mide variable física,
-deF transmisor(elemento secundario)
-deF mide y transforma
-deF (posee 1 transductor incorporado)
++@caR complejo solo en forma gráfico,
 
-imP Señal referencia (v):
-imP orden v es como señal referencia
-imP antes ser convertida
-imP por transductor
+$imP función transferencia
+imP es una propiedad intrínseca
+imP al sistema
 
-imP Servomecanismo:
-*imP servomecanismo son
+caR la función transferencia
+caR solo queda limitada a ec diferenciales
+caR ordinarias,
+caR lineales,
+caR y invariantes en tiempo
 
-+@imP amplificadores señal o
+caR para nosotros todos sistemas
+caR parten desde reposo,
+caR todas sus condiciones iniciales
+caR son iguales a 0
 
-+@imP resultado final en corrección
+comP si a misma entrada
+comP tengo distinta salida
+comP sistema es completamente distinto,
+comP pero si a misma entrada
+comP tengo misma salida
+comP función transferencia es similar
 
-$ejeM (direccion hidraulica o
-ejeM gato hidraulico)
+cuR si entrada es impulso unitario
+cuR entonces queda Y(s)=P(s)
+
+imP se estudia estabilidad sistemas
+imP solamente desde función transferencia planta,
+imP más específicamente polos,
+imP es decir
+imP hay que mirar su denominador
+
+cuR la única posibilidad por la cual
+cuR 1 diagrama polos y ceros
+cuR tenga 1 cero en origen
+cuR es porque genera entrada
+cuR (mejor dicho R(s)
+cuR pero se suele decir que es entrada),
+caR se representa con una X
+
+cuR si entrada
+cuR no genera polos
+cuR entonces
+cuR se trata del impulso unitario
+
+comP para calcular ganancia
+*comP me llevo de
+
++comP estabilidad del sistema y
+
++comP teorema del valor final
+
+imP el residuo del escalón
+imP siempre debe ser 1,
+imP si no es asi,
+imP hiciste mal
+
+textS para sacar ángulo del polo
+textS complejo
+
+imP Representaciones y formas canónicas
+
+textS todas formas
+textS representar función transferencia
+
+imP el signo mas
+imP en forma canónica
+imP es retroalimentación negativa
+imP (corresponde con -b) y
+imP signo menos
+imP es retroalimentación positiva
+imP (corresponde con +b)

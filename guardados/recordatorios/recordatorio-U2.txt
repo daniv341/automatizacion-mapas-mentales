@@ -48,4 +48,25 @@ que es la trayectoria de retroalimentacion y que hace? + salida, suma, error, ce
 que son los elementos de retroalimentacion y ejemplos? + relacion, b, c, sensores & 43, 44
 que es la entrada de referencia r y que representa? + externa, ordenar, comportamiento ideal & 45, 46
 que es la senal de retroalimentacion primaria b? + algebraicamente, error, malla abierta & 47, 48
-cual es la relacion entre retro
+cual es la relacion entre retroalimentacion b y c? + transformado, h, lectura, leida & 49
+que es la senal actuante y cuanto vale en abierta? + suma algebraica, b, r & 50, 51
+como se define el error y quien lo calcula en control? + diferencia, anticipativos, esquematico & 52, 53
+en funcion de que se genera la accion de control? + valor, senal actuante, error & 54
+como actua el punto suma segun la retroalimentacion? + negativa sustractor, positiva sumador & 55, 56
+que pasa en retroalimentacion positiva respecto a FT? + inestable, suma error, reversa & 57
+que es una perturbacion y como entra a la planta? + indeseable, espuria, manipulada, intermedio & 58, 59, 60
+que transforma un muestreador en sistemas de control? + continua, tiempo, discreta & 61
+como se representan los muestreadores ideales? + interruptor, abierto, cierra, instante & 62
+que hace un convertidor analogico a digital A/D? + convierte, analogica, digital & 63
+que hace un convertidor digital a analogico D/A? + discreta, digital, continua, analogica & 64
+que es un transductor en un sistema de control? + dispositivo, convierte, energia & 65
+que es la orden v en un sistema de control? + senal entrada, igual, r & 66
+cuando se requiere un transductor entre orden v y r? + energia, b, antes, convertida & 67, 68
+que es un sistema multivariable en control? + mas, entrada, salida, ambas & 69
+
+subT OTROS SISTEMAS CONTROL
+que es un servomecanismo y cual es su variable c? + potencia, posicion mecanica, derivada & 70, 71
+que son los servomecanismos y que ejemplos tienen? + amplificadores, direccion, gato hidraulico & 72
+que es un regulador y como se llama su entrada? + constante, periodos, punto referencia & 73, 74
+en que se diferencia un regulador de un servomecanismo? + constante, salida, entrada variable & 75
+que diferencia al sensor del transmisor en control? + primario, mide, secundario, transforma & 76

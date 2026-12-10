@@ -1,22 +1,22 @@
 {
   "entradas": [
     {
-      "recordatorio": "../guardados/recordatorios/recordatorio-U1.txt",
-      "respuestas": "../guardados/rutas/1 - Sistemas de Control.txt",
-      "drawio": "E:\\FACULTAD UTN FRT\\4-CUARTO AÑO\\teoria de control\\mapas mentales\\1 - Sistemas de Control.drawio",
+      "recordatorio": "../guardados/recordatorios/recordatorio-U3.txt",
+      "respuestas": "../guardados/rutas/3 - Estrategias de Control.txt",
+      "drawio": "E:\\FACULTAD UTN FRT\\4-CUARTO AÑO\\teoria de control\\mapas mentales\\3 - Estrategias de Control.drawio",
       "resaltar": true,
-      "colores": "rosadoClaro",
+      "colores": "bordo",
       "voz_rutas": true,
-      "imagen_mapa": "E:\\FACULTAD UTN FRT\\4-CUARTO AÑO\\teoria de control\\mapas mentales\\1 - Sistemas de Control.jpg"
+      "imagen_mapa": "E:\\FACULTAD UTN FRT\\4-CUARTO AÑO\\teoria de control\\mapas mentales\\3 - Estrategias de Control.jpg"
     },
     {
-      "recordatorio": "../guardados/recordatorios/recordatorio-U2.txt",
-      "respuestas": "../guardados/rutas/2 - Terminologia de los Sistemas de Control.txt",
-      "drawio": "E:\\FACULTAD UTN FRT\\4-CUARTO AÑO\\teoria de control\\mapas mentales\\2 - Terminologia de los Sistemas de Control.drawio",
+      "recordatorio": "../guardados/recordatorios/recordatorio-U4.txt",
+      "respuestas": "../guardados/rutas/4 - Funcion de Transferencia.txt",
+      "drawio": "E:\\FACULTAD UTN FRT\\4-CUARTO AÑO\\teoria de control\\mapas mentales\\4 - Funcion de Transferencia.drawio",
       "resaltar": false,
-      "colores": "verdeClaro",
+      "colores": "verdeOscuro",
       "voz_rutas": true,
-      "imagen_mapa": "E:\\FACULTAD UTN FRT\\4-CUARTO AÑO\\teoria de control\\mapas mentales\\2 - Terminologia de los Sistemas de Control.jpg"
+      "imagen_mapa": "E:\\FACULTAD UTN FRT\\4-CUARTO AÑO\\teoria de control\\mapas mentales\\4 - Funcion de Transferencia.jpg"
     }
   ]
 }

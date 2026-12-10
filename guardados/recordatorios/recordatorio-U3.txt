@@ -1,89 +1,76 @@
 subT CONCEPTO Y DEFINICION CONTROL PID
-que es un PID? + control, desviacion, correctiva, error & 1
-banda proporcional + reaccion & 2
-tiempo integral + correcion, suficiente & 3
-tiempo derivativo + velocidad, produce & 4
-que hacen en conjunto? + suma, ajustar & 5
-que logro al ajustar estos parametros? + proveer, eficiente, requiera & 6
-como puedo describir respuesta controlador? + grado, velocidad, oscilacion & 7, 8, 9
-que no garantiza? + control, estabilidad & 10
-controladores PI + sensible, deseado & 11
+que es y que hace un controlador PID? + realimentacion, error, correctiva, anular & 1
+que son las estrategias de control respecto al error? + capacidad, decidir, gestionar, error & 2
+para que se usa la suma de las tres acciones del PID? + ajustar, proceso, elemento, control & 3
+como funciona el control ONOFF y cual es su estabilidad? + posiciones, inestables, estrategia, no & 4
+en que tres terminos se describe respuesta del PID? + magnitud, velocidad, oscilacion & 5, 6, 7
+que no garantiza el uso de un controlador PID? + control optimo, estabilidad & 8
+por que son tan comunes los controladores PI? + derivativa, ruido, integral, deseado & 9
 
 subT FUNCIONAMIENTO PID
-que se necesita para correcto funcionamiento? + sensor, controlador, actuador & 12
+que tres elementos minimos necesita el funcionamiento PID? + sensor, controlador, actuador & 10, 11, 12
 
 subT PASOS PID
-1 paso + lee & 15
-2 paso + naturaleza & 16
-3 paso + resta, deseado & 17
-4 paso + señal error & 18
-5 paso + tres sumadas, gobernar & 19
-6 paso + variable manipulada, transformada & 20
+que lee al inicio el PID y como es el punto consigna? + externa, naturaleza, rango, sensor & 13, 14
+como obtiene la diferencia o error en los pasos PID? + resta, actual, consigna, error & 15
+como procesan el error y arman salida los pasos PID? + tres, componentes, sumadas, actuador & 16, 17
+que es la variable manipulada en pasos PID y que requiere? + resultante, transformada, compatible, actuador & 18
 
 subT ACCION PROPORCIONAL
-en que consiste la accion prporcional? + producto, estacionario & 21
-existe un limite para la accion proporcional? + algunos, a deseados, sobreoscilacion & 22
-considera el tiempo? + estacionario, variacion, incluyendo & 23
-que pasa si la ganancia aumenta? + pequeña, rapido, inestibilidad & 25
-que pasa si K tiende a infinito? + on off & 26
-que inconveniente tiene la accion proporcional? + desviacion permanente, consigna & 27
-como podemos reducir el offset? + banda, inestabilidad & 28
-que relacion hay entre ganancia y banda proporcional? + aumento, disminuyo & 29
-que es la banda proporcional? + porcentaje, carrera completa & 30
-que es el criterio de sintonia? + valor, caracteristicas & 32
-cuando usar solo proporcional? + aceptable, ninguna & 33
-cual es la funcion de la banda integral y derivativa? + acompañan, reducir, brusca & 34
+que relacion establece la accion proporcional? + lineal, controlada, elemento, final & 19
+que es la sobreoscilacion en accion proporcional? + limite, constante, valores, superiores & 20
+cuando el control proporcional es proporcional lineal? + ganancia, igual, uno, distinto & 21
+que es la ganancia en accion proporcional y sus casos? + error, orden, equivalente, mayor & 22
+como actua la ganancia proporcional segun si es mayor a 1? + amplitud, amplificador, atenuador & 23
+a que tiende accion proporcional si K va a infinito? + estrategia, control, on/off & 24
+que es la banda proporcional en accion proporcional? + reciproca, porcentaje, carrera, completa & 25
+que provoca una ganancia muy alta en accion proporcional? + onoff, banda muerta, pequena & 26
+cual es la dificultad principal de la accion proporcional? + ejecuta, una, vez, error & 27
+de que depende el criterio de sintonia en proporcional? + ganancia, fisicas, critica, sintonia & 28
+cuando se usa solo accion proporcional sin otras bandas? + offset, aceptable, ajuste, fino & 29
+cual es la funcion de bandas I y D junto a proporcional? + acompanan, ajuste, offset, brusca & 30
 
 subT ACCION INTEGRAL
-cual es proposito accion integral? + disminuir, estado estacionario & 35
-cuando actua esta banda integral? + persiste, desviacion, promediarlo & 36
-una vez obtenida la integral del error, que hago? + I, adicionada, estable & 38
-por que se caracteriza? + repeticiones, reciproca & 39
-funciona bien ante perturbaciones pequeñas? + pequeñas, desestabiliza & 41
-cuando utilizar banda integral? + mantener, determinado & 40
+que es el offset y por que se produce en control? + setpoint, real, proporcional, vez & 31
+como corrige el offset la accion integral? + iterativa, unidad, tiempo, velocidad & 32
+como se mide la accion integral? + repeticiones, unidad, tiempo, minuto & 33
+como reducir offset sin accion integral y que cuidar? + disminuyendo, banda, proporcional, inestabilidad & 34
+por que falla la accion integral ante perturbaciones? + perturbaciones, pequenas, desestabiliza & 35
 
 subT ACCION DERIVATIVA
-cuando se manifiesta? + cambio, absoluto & 42
-que es un error? + desviacion existente & 43
-cual es su funcion respecto al error? + mantener, velocidad & 44
-como es el proceso de este controlador? + deriva, multiplica, suma & 45
-por que debo adaptar respuesta? + derivativa, rapido & 46
-por que se caracteriza el controlador derivativo? + derivada, inestabilidad, oscila & 47
-cuando es adecuada accion derivativa? + retraso, repercusion & 49
-por que no se la usa mucho? + sensibilidad, complicaciones & 52
-que problema tiene esta accion derivativa? + reacciona, velocidad & 50
-en que nos ayuda a disminuir? + Sobrepico, arranque, retardo, recuperacion & 51
-cuando es optimo tiempo derivativo? + retoma, minima & 56
-que pasa si tiempo derivativo es grande? +  reaccion, rapidez & 57
-que pasa si tiempo derivativo es pequeño? + frenar, alrededor & 58
-que pasa si sistema es sensible? + pequeño, turbulencias, inofensivas & 53, 54
+que hace la accion derivativa frente al error? + anticipacion, adelantara, valor, constante & 36
+cuando se manifiesta la accion derivativa? + cambio, valor absoluto, constante & 37
+por que se usa pocas veces la accion derivativa? + sensible, abrir, cerrar, inestable & 38
+que entrada permite trabajar a la banda derivativa? + unica, rampa, unitaria & 39
+por que parametro se caracteriza el control derivativo? + tiempo, derivada, minutos, anticipo & 40
+ante que perfiles de entrada actua el control derivativo? + rampa, parabola & 41
+cuando es adecuada la accion derivativa en un proceso? + retraso, valvula, repercusion, controlada & 42
+cual es el problema de la accion derivativa? + reacciona, velocidad, cambio & 43
+que beneficios aporta la accion derivativa en el proceso? + sobrepico, arranque, retardo, recuperacion & 44
+que causa la accion derivativa en un sistema muy sensible? + turbulencias, variaciones, ruido, graves & 45, 46
+que es el tiempo de accion derivada en control D? + intervalo, proporcional, iguala, rampa & 47
+cual es el tiempo optimo de la accion derivativa? + retorna, consigna, minimas, oscilaciones & 48
+que pasa si el tiempo derivativo es muy grande o pequeno? + violencia, rapidez, inercia, oscilando & 49, 50
 
-subT LIMITACION DE UN CONTROL PID
-siempre es eficiente? + ineficiente & 59
-como mejorarlo? + combinando, lazo abierto & 60
-cuando puede dar desempeño inadecuado + reducida, no dispare & 61
-en donde se desempeña mejor? + lineales, variable & 62
-que afecta a la parte derivativa? + ruido, pequeñas & 63
-
-subT APLICACIONES PID
-para que fueron inventados? + simplificar, mejor & 64
-donde se lo utiliza mucho? + presion, fuerza, quimica & 65
+subT LIMITACIONES UN CONTROL PID
+como mejorar el desempeno ante limitaciones de un PID? + lazo cerrado, lazo abierto & 52
+cuando da desempeno inadecuado la ganancia en un PID? + reducida, dispare, oscile & 53
+como es el desempeno del PID en sistemas no lineales? + lineales, no lineales, variable & 54
+como afecta el ruido a la parte derivativa del PID? + pequenas, variaciones, cambio, grande & 55
 
 subT CONCEPTOS PREVIOS
-que es el rango? + dentro limite, instrumento & 70
-que es el span? + aritmetica, lectura & 71
-que es la banda muerta? + variar, respuestas, retroalimentacion, corrija & 72
-es necesario siempre el error 0? + practico, aceptable, estable & 74
-que es un sistema robusto y uno sensible? + integral, bruscas, conviene & 75
+que es el rango de un instrumento en control? + valores, limite, superior, inferior & 56
+que es el span o alcance de un instrumento? + diferencia, limite, superior, inferior & 57
+que es la banda muerta y como se mide en control? + reacciona, exceso, defecto, alcance & 58
+que sucede si un dispositivo no tiene banda muerta? + apaga, prende, arruine, inercia & 59
+como se relaciona la tolerancia del error con el costo? + mayor, barato, menor, caro & 60
+como difiere estabilidad entre estrategia y control? + aceptable, banda muerta, inestable & 61
 
 subT ELEMENTOS DE RETROALIMENTACION
-de que se encargan los elementos primarios? + medir, transmitirla, & 76
-que y que hace el elemento secundario de retroalimentacion? + transductor,convierte, electrica & 77
+que funcion cumplen los elementos primarios en control? + medir, fisica, quimica, transmitirla & 62
+que es y que hace el transductor en retroalimentacion? + secundario, convierte, electrica, controlador & 63
+que elemento se encarga de transmitir y retroalimentar? + elemento, secundario, transductor & 64, 65
 
-subT SEÑALES DE PID
-que hace la señal P? + mueve, multiplicados & 80
-a que conduce una mayor ganancia? + accion, control & 81
-que hace la señal I? + sumando, repitiendo & 82
-que implica una disminucion de I? + mayor, control & 83
-que hace la señal D? + pendiente, anticipa, aumento & 84
-la señal D es proporcional al error? + proyeccion, consecuencia, pendiente & 85
+subT APLICACIONES
+para que fueron inventados los controladores PID? + simplificar, operadores, mejor, control & 66
+en que aplicaciones criticas se utiliza el control PID? + presion, flujo, fuerza, velocidad & 67
