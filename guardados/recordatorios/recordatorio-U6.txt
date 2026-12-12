@@ -1,68 +1,73 @@
 subT INTRODUCCION AL CONCEPTO ESTABILIDAD
-por que es importante la estabilidad en control? + requerimiento, inestable, inutil & 1
-como se define estabilidad ante entrada acotada? + entrada acotada, salida acotada & 2, 3
-como responde sistema estable ante r(t) especifica? + tender, entrada, limite especificado & 4, 5
-que exige estabilidad respecto a entradas escalon? + toda entrada, salidas finitas & 6, 7
-como se determina estabilidad de sistema continuo? + respuesta, entradas, perturbaciones & 8
-como es respuesta al impulso en sistema estable? + tiende, cero, amortiguando, reposo & 9
-cuando un sistema es marginalmente estable? + valor finito, distinto, cero & 10
-como se consideran sistemas marginalmente estables? + fines, estudio, inestables & 11
-como se comporta entrada escalon unitario en tiempo? + no extingue, mantiene, uno & 12
-como se comportan rampa y escalon en mundo real? + no infinita, tiende, escalon & 13, 14, 15
+por que la estabilidad es requisito en sistema control? + estable, inestable, inutil & 1
+que exige la estabilidad respecto a entrada y salida? + finita, limite, todas, entradas & 2
+como se define un sistema estable por entradas acotadas? + entrada, acotada, finita, salida & 3
+como debe responder sistema estable a una r(t) especifica? + tender, dispararse, limite, entrada & 4, 5
+basta una entrada escalon finita para estabilidad? + no, sola, toda, finitas & 6, 7
+como se determina estabilidad de un sistema continuo? + respuesta, entradas, perturbaciones & 8
+cuando es estable un sistema continuo ante impulso? + cero, infinito, amortiguando, reposo & 9
+cuando un sistema es marginalmente estable y como se toma? + finito, distinto, cero, inestables & 10, 11
+como difiere el escalon del impulso al tender a infinito? + extingue, infinito, mantiene, uno & 12
+que permite determinar el criterio de estabilidad? + absoluta, factorizar, orden, superior & 13
+como es onda y error en sistemas marginalmente estables? + senoidal, cosenoidal, dispara, cero & 14
+con que tipo de sistemas trabajamos en estabilidad? + SISO, entrada, salida, univariable & 15
+como considera el control a los marginalmente estables? + punto, vista, control, inestable & 16
 
 subT ESTUDIO FUNCION
-que son ceros y polos en funcion transferencia? + raices, numerador, denominador & 19, 20
-que representa K en funcion de transferencia? + constante multiplicadora, ganancia & 21
-que hacen los ceros en funcion transferencia? + variable compleja, convierte, cero & 22
-que hacen los polos en funcion transferencia? + infinita, denominador, cero & 23
-como influyen cuadrantes de raices en estabilidad? + inestable, estable & 24, 25
-a que region pertenece eje imaginario excepto origen? + region, inestabilidad & 26
+que son ceros, polos y K en el estudio de la FT? + numerador, denominador, constante, ganancia & 18, 19, 20
+que hacen los ceros y polos con la FT en variable s? + convierte, cero, infinita, denominador & 21, 22
+en que cuadrantes las raices indican estabilidad en FT? + 1-4, inestable, 2-3, estable & 23, 24
+a que region pertenece el eje imaginario en estudio FT? + excepto, origen, region, inestabilidad & 25
 
 subT ESTUDIO ESTABILIDAD
-que forma tiene salida al impulso con polos reales? + suma, terminos exponenciales & 27
-cuando es inestable sistema con terminos exponenciales? + exponencial creciente, salida, crecera & 30
-que forma tiene salida cuando hay pares polos +-jw? + siempre, oscilacion & 31
-cuando es estable o inestable una oscilacion por polos? + real negativa estable, positiva inestable & 32, 33
-como determina lado del diagrama polos la estabilidad? + izquierdo estable, derecho inestable & 34, 35
-cuando es marginalmente estable segun ubicacion polos? + eje imaginario, real cero & 36
-que relevancia tienen polos y ceros en estabilidad? + polos importantes, ceros irrelevantes & 37
-en que consiste diseno de sistemas control lineal? + manipular localizacion, polos, ceros & 38
-como se clasifica la estabilidad para analisis y diseno? + estabilidad absoluta, estabilidad relativa & 39
-a que se refiere la estabilidad absoluta? + estable, inestable & 40
+como es salida con polos reales e impulso y si crece? + suma, exponenciales, creciente, inestable & 26, 27
+como es salida con polos complejos y cuando es estable? + oscilacion, negativa, estable, positiva & 28, 29, 30
+como definen estabilidad los lados del diagrama polos? + todos, izquierdo, uno, derecho & 31, 32
+cuando hay estabilidad marginal segun ubicacion de polos? + eje, imaginario, cero, derecho & 33
+importan los ceros de la FT en estudio de estabilidad? + polos, importantes, ceros, irrelevantes & 34
+en que consiste el diseno de sistemas de control lineal? + manipular, polos, ceros, especificaciones & 35
+como se clasifica la estabilidad para analisis y diseno? + estabilidad, absoluta, relativa & 36
+a que responde la estabilidad absoluta en un sistema? + estable, semiplano, no, ubicacion & 37
+que representan K, K1, K2 y K3 en estudio estabilidad? + sistema, anticipativos, planta, retroalimentacion & 38
 
 subT OTROS CONCEPTOS
-que mide la estabilidad relativa en un sistema? + grado, estabilidad, tan estable & 41
-a que se debe la respuesta de estado cero? + entrada unicamente, iniciales cero & 42
-a que se debe la respuesta de entrada cero? + condiciones iniciales, entradas cero & 43
+que mide la estabilidad relativa en un sistema estable? + tan, estable, grado, estabilidad & 39
+cuales son las respuestas estado cero y entrada cero? + entrada, condiciones, iniciales, cero & 40, 41
+que ocurre con la salida si la entrada es una rampa? + rampa, tiende, infinito, salida & 43
+existe un escalon puro en sistemas reales de control? + no, pequenas, rampas, setpoint & 44
+por que r(t)=1 en la definicion de escalon unitario? + definicion, 1(t), 1, t>=0 & 45
 
-subT CRITERIO ROUTH – HURWITZ
-que preguntas plantea problema estabilidad en control? + condiciones inestable, como estabiliza & 45, 46
-que permite determinar el criterio de routh-hurwitz? + cantidad polos, semiplano derecho & 47
-que tipo de metodo y estabilidad da routh-hurwitz? + metodo algebraico, estabilidad absoluta & 48
-a que polinomios se aplica criterio routh-hurwitz? + cantidad finita, terminos & 49
-que tipo de polos analiza el criterio de routh? + polos reales, no complejos & 51
-para que grado de polinomio FT se usa criterio routh? + denominador, grado mayor, 3 & 52
+subT CRITERIO ROUTH - HURWITZ
+cual es el problema clave que motiva routh-hurwitz? + estabilidad, condiciones, inestable, estabiliza & 46, 47
+que determina el criterio de routh-hurwitz sin factorear? + cantidad, polos, derecho, factorear & 48
+que tipo de metodo es routh y a que polinomios aplica? + algebraico, absoluta, finita, terminos & 49, 50
+que polos analiza routh en la materia para orden superior? + orden, superior, reales, complejos & 51, 52
+para que grado de denominador y raices se usa routh? + mayor, 3, baskara, reales & 53, 54
 
 subT LIMITACIONES
-cual es alcance y limite en plano s de routh? + semiplano izquierdo-derecho, eje jw & 54, 55
-que limitacion tiene routh sobre grado estabilidad? + solo general, no grado & 56, 57
-que signo tiene ganancia K en analisis estabilidad? + mayor cero, no negativo & 58, 59
+cual es la primera limitacion de routh y su limite? + semiplano, izquierdo, derecho, jw & 55, 56
+cual es la segunda limitacion del criterio de routh? + general, suficiente, grado, estabilidad & 57, 58
+que signo tiene K en routh y que pasa si es negativo? + mayor, cero, conceptual, analiticamente & 59, 60
 
 subT CONDICIONES NECESARIAS
-cuales son condiciones necesarias para estabilidad? + mismo signo, ninguno cero & 60, 61
-por que no son suficientes condiciones necesarias? + raices, no semiplano izquierdo & 62
-cuando se continua con procedimiento de tabla routh? + limitar polos, lado derecho & 63, 64
-cual es condicion necesaria y suficiente estabilidad? + partes reales, raices, negativas & 65
-que asegura condicion suficiente del criterio routh? + y(t), disminuya exponencialmente, tiempo & 66
+cuales son las dos condiciones necesarias de routh? + mismo, signo, cero, termino & 61, 62
+son suficientes las condiciones necesarias de routh? + no, estable, suficientes, izquierdo & 63, 64
+cuando seguir routh si no se cumplen las condiciones? + absoluta, cuantos, limitar, derecho & 65, 66, 67
+cual es condicion necesaria y suficiente de estabilidad? + reales, negativas, disminuya, exponencialmente & 68, 69
+sobre que tipo de ecuacion puede usarse criterio routh? + ecuacion, algebraica & 70
+dice el criterio routh como estabilizar sistema inestable? + inestable, no, dice, estabilizarlo & 71
+que ocurre probablemente cuando un coeficiente es cero? + marginalmente, polos, jw, limite & 72
 
 subT PROCEDIMIENTO
-como se inicia construccion de la tabla routh? + dos renglones, mayor grado & 67, 68
-que coeficientes van en primera y segunda fila routh? + primero tercero, segundo cuarto & 69, 70
-como se calculan filas adicionales en tabla routh? + filas anteriores, hasta ceros & 71, 72
-que indica primera columna completada de tabla routh? + mismo signo, cambios signo & 73, 74
+como se inicia el procedimiento de la tabla routh? + tabla, dos, renglones, alto & 73, 74
+que coeficientes van en primera y segunda fila de routh? + primero, tercero, segundo, cuarto & 75, 76
+como se calculan las filas adicionales en la tabla routh? + dos, anteriores, horizontal, ceros & 77, 78
+como se evalua estabilidad en primera columna de routh? + columna, mismo, signo, cambios & 79, 80
+cuantas columnas y filas lleva la tabla de routh? + orden, cero, orden+1, filas & 81
 
 subT CASOS ESPECIALES
-como salvar cero en primer elemento de fila routh? + reemplazar cero, positivo, epsilon & 76, 77
-como proceder si aparece fila de ceros en routh? + primera derivada, ecuacion auxiliar & 78, 79
-como medir cercania a inestabilidad con routh? + moviendo eje, izquierda, finita & 80, 81
-que significa inestable respecto a sigma al correr eje? + polos entre 0, sigma & 82, 83
+como resolver primer elemento cero en fila de tabla routh? + reemplazar, pequeno, positivo, epsilon & 83, 84
+como proceder si aparece una fila de ceros en tabla routh? + primera, derivada, auxiliar, coeficientes & 85, 86
+como usar routh para estudiar estabilidad relativa? + cerca, mover, eje, relativa & 87, 88
+que sustitucion se hace para evaluar nuevo eje en routh? + nuevo, eje, reemplazar, s & 89
+que indica inestabilidad respecto al nuevo eje en routh? + nuevo, estable, polos, cambios & 90

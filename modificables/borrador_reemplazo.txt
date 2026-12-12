@@ -1,162 +1,199 @@
-~imP la respuesta transitoria es y(t)
-imP es transformada inversa laplace,
-imP es como responde sistema 
-imP en tiempo(plano real) o
-imP salida
+~imP el criterio me permite
+imP determinar estabilidad absoluta del sistema
+imP sin factorizar y
+imP orden superior (orden mayor a 2)
 
-~comP analizamos sistemas 2do orden,
-comP son susceptibles tener parámetros,
-comP además orden superior
-comP se pueden generalizar
-comP para 2do orden
-comP ya que son mucho más sencillos
+~imP la estabilidad absoluta 
+imP solo responde a pregunta
+imP si es estable o
+imP no
+imP (con respecto al semiplano 
+imP izquierdo o
+imP derecho),
+imP no su ubicación,
+cuR puede usarse
+cuR para estabilidad relativa 
+cuR pero su fin principal
+cuR es resolver estabilidad absoluta
 
-~deF hablar orden 
-deF se refiere a cantidad polos
-deF (osea P(s))
+~caR no analiza polos complejos,
+caR solo polos reales
 
-~deF G(s) es planta,
-deF P(s) es lazo cerrado,
-deF Y(s) es del sistema incluido su entrada
+~imP los marginalmente estables
+imP tienen una estabilidad particular o
+imP inestabilidad particular,
+comP ya que al ser una onda 
+comP senoidal o
+comP cosenoidal pura
+comP dependiendo del angulo fase,
+comP error no se dispara,
+comP pero tampoco tiende a 0
 
-~cuR los 1er orden
-cuR tienen una respuesta
-cuR que no nos sirven,
-cuR nos permite interpretarlos 
-cuR pero no estudiarlos
+~imP estabilidad es
+imP que entrada
+imP debe ser finita y
+imP mi salida
+imP debe ser finita,
+imP debe incrementarse
+imP dentro de 1 límite,
+caR debe ser estable a todas entradas
+caR (si es estable a rampa 
+caR también debe serlo al escalón etc,
+caR no debe haber excepciones,
+caR para cualquier entrada
+caR debe ser estable)
 
-~comP los parámetros respuesta transitoria
-comP se obtienen parámetros función transferencia,
-comP son parámetros totalmente diferentes
+~caR el escalón es entrada 
+caR mas fácil provocar y
+caR más agresiva
 
-~imP zeta es relación amortiguamiento,
-imP es 1 coeficiente que me dice
-imP como se amortigua sistema,
-imP eso te dará 
-imP frecuencia del amortiguamiento y
-imP amplitud del amortiguamiento,
-imP es relación que existe
-imP entre 
-imP frecuencia natural no amortiguada y
-imP su amortiguamiento
-imP (esto sirve para que función 
-imP decrezca y
-imP tiende a 0),
-caR analiticamente es coseno del angulo
+~comP si entrada es una rampa
+comP entonces podemos decir
+comP que entrada
+comP tiende a infinito
+comP porque tiende a t,
+comP por lo tanto salida 
+comP también tiende a infinito
 
-~comP nos interesa zeta
-comP porque nos da tipo respuesta del sistema,
-caR siempre es positivo,
-caR si es negativo te da polos
-caR con parte real positivo
+~cuR no existe 1 escalón puro,
+cuR en sistemas reales,
+cuR al poner 1 escalón
+cuR lo que hace es sistema es 
+cuR usar pequeñas rampas
+cuR hasta llegar al set point,
+cuR no es 1 escalón brusco 
+cuR ni una rampa infinita,
+cuR uso rampa para llegar al escalón
+ejeM (si llevo aire 10 a 25
+ejeM es 1 escalón 15 
+ejeM no es unitario)
 
-~imP phi es ángulo entrada
-imP con polo complejo,
-comP no se positiviza ángulo
-comP porque ángulos positivos
-comP corresponden a polos complejos
-comP con parte real positiva(inestable)
+~deF r(t) = 1
+deF porque por definición 
+deF r(t) = 1(t) 
+deF es 1 para t>=0
 
-~imP omega sub n frecuencia natural no amortiguada,
-imP es frecuencia a la cual
-imP oscila sistema en caso 
-imP de que no exista zeta o sea cero,
-cuR esta si es una frecuencia
-cuR porque es 1 senoidal pura,
-caR es distancia radial entre 
-caR origen y
-caR polo complejo
+~imP los sistemas marginalmente estables
+imP desde punto vista del control
+imP es inestable
 
-~imP omega sub d frecuencia natural amortiguada,
-imP es frecuencia a la cual
-imP oscila sistema
-imP cuando amortiguamiento fuera distinto 0,
-cuR no es una frecuencia,
-cuR ya que no es periódica,
-caR es magnitud parte imaginaria 
-caR del polo complejo
+~imP el criterio routh
+imP necesita que ecuación característica
+imP esté 
+imP completo 
+imP expandido e
+imP igualado a 0
 
-~caR los parametros
-caR zeta,
-caR omega sub n y 
-caR omega sub d 
-caR estan en plano complejo
+~caR determina estabilidad absoluta solamente,
+caR no su localización
 
-~cuR la respuesta transitoria 
-cuR abajo es para una entrada 
-cuR en escalón unitario,
-cuR si fuera una rampa o impulso 
-cuR sería totalmente distinto
+~imP necesita que polinomio denominador
+imP debe estar completo,
+imP todos coeficientes deben ser reales y
+imP deben tener mismo signo,
+comP estas condiciones son necesarias,
+comP pero no garantizan
+comP que sea estable,
+comP por ello
+comP se usa criterio routh
 
-~caR es mucho más veloz
-caR que sobreamortiguado
+~comP si alguna estas
+comP no se cumple 
+comP podemos decir que sistema 
+comP no es estable
 
-~cuR (es oscilatorio permanente,
-cuR sería 1 on off
-cuR con banda muerta)
+~caR solo puede determinar estabilidad 
+caR respecto al semiplano
+caR izquierdo y derecho,
+imP límite estabilidad
+imP es eje jw
 
-~imP entre 0,4 y 0,8
-imP es 1 valor óptimo para zeta,
-comP ya que menores a 0,4
-comP tiene 1 sobrepico muy grande
-comP (tiene 
-comP una ganancia muy grande o
-comP banda proporcional muy chica) y
-comP mayores a 0,8
-comP responde lentamente
-comP porque se aproxima a zeta = 1
+~cuR solo me resuelve estabilidad absoluta,
+cuR esto no es suficiente 
+cuR también interesa grado estabilidad
 
-~deF el tiempo retardo
-deF es 1 valor referencia,
-cuR no se calcula 
-cuR ni se demuestra
+~caR solo puede usarse
+caR si ecuación es algebraica,
+caR después esto criterio 
+caR no puede aplicarse
 
-~imP el tiempo crecimiento
-imP es tiempo que le toma alcanzar 
-imP valor deseado
-imP por primera vez,
-caR en este punto derivada y(t)=0
+~cuR si sistema resulta inestable,
+cuR criterio no nos dice
+cuR cómo estabilizarlo
 
-~imP el tiempo pico
-imP es tiempo que le toma alcanzar 
-imP máximo absoluto o
-imP sobrepico
-cuR (este valor máximo
-cuR es frecuencia máxima 
-cuR a la cual puede oscilar sistema,
-cuR más allá este valor,
-cuR se rompe)
+~comP cuando 1 coeficiente es 0
+comP es muy probable
+comP que sistema en mejor casos
+comP sea marginalmente estable
+comP (habrá polos en eje jw)
+comP por eso eje jw es límite
 
-~imP el sistema
-imP tiene 2 estados,
-deF transitorio,
-deF todo que está antes del tiempo establecimiento,
-deF y estacionario
-deF (aquí podemos decir 
-deF que sistema alcanzó estabilidad) 
-deF todo que está después del tiempo establecimiento
+~caR trabajamos con sistemas SISO
+caR (una entrada y
+caR una salida) 
+deF también llamados univariable
 
-~imP el tiempo que determina
-imP cuando sistema
-imP es estable o
-imP no 
-imP es tiempo establecimiento
+~cuR si me interesa saber cuantos polos 
+cuR están en semiplano derecho
+cuR puedo seguir con criterio
+cuR aunque alguna condiciones 
+cuR no se cumpla
 
-~caR los sistemas primer orden
-caR son críticamente amortiguado a sobreamortiguado,
-caR si tienen tiempo establecimiento 
-caR pero solamente por defecto,
-caR no tienen 
-caR tiempo crecimiento,
-caR pico ni
-caR sobrepico,
-comP por eso estudiamos 
-comP segundo orden subamortiguados
+~pasoS para saber esto 
+pasoS yo tengo que contar cantidad 
+pasoS cambio signo en primera columna tabla routh
 
-~comP lo que hace que una onda 
-comP se amortigue
-comP es una exponencial decreciente
+~pasoS se completan tantas columnas
+pasoS como orden tenga sistema,
+pasoS si me faltan términos 
+pasoS completo con 0,
+pasoS y tantas filas
+pasoS como sea orden más 1
+ejeM (orden 5, serán 6 filas)
 
-~comP a medida que yo pido más exactitud 
-comP tiempo establecimiento
-comP esta mas lejo del origen
+~imP si todos signos primera columna
+imP tienen mismo signo
+imP entonces sistema es estable
+
+~imP si hay 1 cambio signo o
+imP 1 signo diferente
+imP entonces sistema
+imP es inestable
+
+~deF K sin subíndice
+deF es ganancia del sistema,
+deF si fuera K1 es g1(elementos anticipativos) 
+deF K2 que es g2(planta),
+deF K3 que es H(elementos retroalimentación)
+
+~cuR si solo te pide saber
+cuR para que valores sistema
+cuR es menos inestable posible,
+cuR si ganancia fuera negativa puedes dejarlo,
+cuR pero no puedes
+cuR evitar inestabilidad
+
+~comP si yo quiero saber que tan cerca inestabilidad está
+comP lo que puedo hacer 
+comP es mover mi eje tantas unidades
+comP como yo quiera saber 
+comP lejanía del 0
+comP que pueden estar polos y
+comP evaluar estabilidad mi sistema 
+comP de acuerdo al nuevo eje,
+deF este estudio
+deF se llama estabilidad relativa
+
+~pasoS lo que debo hacer es
+pasoS elegir mi nuevo eje y
+pasoS reemplarzo en s por (r- sigma)
+
+~comP si sale inestable según este nuevo eje
+comP es inestable respecto 
+comP a este nuevo eje,
+comP no que sistema sea inestable,
+comP sistema ya era estable,
+comP y cantidad polos entre 
+comP este nuevo eje y
+comP 0 
+comP será cantidad cambios signo

@@ -1,33 +1,38 @@
-Respuesta transitoria y orden del sistema
-la respuesta transitoria es y(t) es la transformada inversa de laplace, es como responde el sistema en el tiempo(plano real) o salida
-analizamos sistemas de 2do orden, son susceptibles de tener parámetros, además los de orden superior se pueden generalizar para 2do orden ya que son mucho más sencillos
-hablar de orden se refiere a la cantidad de polos(osea P(s))
-G(s) es de la planta, P(s) es la de lazo cerrado, Y(s) es la del sistema incluido su entrada
-los de 1er orden tienen una respuesta que no nos sirven, nos permite interpretarlos pero no estudiarlos
-Parámetros del sistema y frecuencia
-los parámetros de la respuesta transitoria se obtienen de los parámetros de la función de transferencia, son parámetros totalmente diferentes
-zeta es la relación de amortiguamiento, es un coeficiente que me dice como se amortigua el sistema, eso te dará la frecuencia del amortiguamiento y la amplitud del amortiguamiento, es la relación que existe entre la frecuencia natural no amortiguada y su amortiguamiento(esto sirve para que la función decrezca y tiende a 0), analiticamente es el coseno del angulo
-nos interesa zeta porque nos da el tipo de respuesta del sistema, siempre es positivo, si es negativo te da polos con parte real positivo
-phi es el ángulo de la entrada con el polo complejo, no se positiviza el ángulo porque ángulos positivos corresponden a polos complejos con parte real positiva(inestable)
-omega sub n frecuencia natural no amortiguada, es la frecuencia a la cual oscila el sistema en caso de que no exista zeta o sea cero, esta si es una frecuencia porque es un senoidal pura, es la distancia radial entre el origen y el polo complejo
-omega sub d frecuencia natural amortiguada, es la frecuencia a la cual oscila el sistema cuando el amortiguamiento fuera distinto de 0, strictly no es una frecuencia, ya que no es periódica, es la magnitud de la parte imaginaria del polo complejo
-zeta, omega sib n y omega sub d estan en el plano complejo
-la respuesta transitoria de abajo es para una entrada en escalón unitario, si fuera una rampa o impulso sería totalmente distinto
-  
+Criterio de estabilidad y generalidades
+el criterio me me permite determinar la estabilidad absoluta del sistema sin factorizar y de orden superior (orden mayor a 2)
+la estabilidad absoluta solo responde a la pregunta si es estable o no(con respecto al semiplano izquierdo o derecho), no su ubicación, puede usarse para la estabilidad relativa pero su fin principal es resolver la estabilidad absoluta
+no analiza polos complejos, solo polos reales
+los marginalmente estables tienen una estabilidad particular o inestabilidad particular, ya que al ser una onda senoidal o cosenoidal pura dependiendo del angulo de fase, el error no se dispara, pero tampoco tiende a 0
+estabilidad es que la entrada debe ser finita y mi salida debe ser finita, debe incrementarse dentro de un límite, debe ser estable a todas las entradas(si es estable a la rampa también debe serlo al escalón etc, no debe haber excepciones, para cualquier entrada debe ser estable)
+Tipos de entradas y comportamiento
+el escalón es la entrada mas fácil de provocar y la más agresiva
+si la entrada es una rampa entonces podemos decir que la entrada tiende a infinito porque tiende a t, por lo tanto la salida también tiende a infinito
+no existe un escalón puro, en los sistemas reales, al poner un escalón lo que hace es sistema es usar pequeñas rampas hasta llegar al set point, no es un escalón brusco ni una rampa infinita, uso la rampa para llegar al escalón(si llevo el aire de 10 a 25 es un escalón de 15 no es unitario)
+r(t) = 1 porque por definición r(t) = 1(t) es 1 para t>=0
 
-Clasificación según la relación de amortiguamiento
-si zeta > 1 es sobreamortiguado y corresponde a polos reales distintos
-si zeta = 1 es críticamente amortiguado y corresponde a por lo menos un par de polos reales e iguales, es mucho más veloz que el sobreamortiguado
-si zeta = 0 oscila indefinidamente, ya que la respuesta no se extingue, es marginalmente estable, están sobre el eje jw(es oscilatorio permanente, sería un on off con banda muerta)
-si 0 < zeta < 1 es subamortiguado y corresponde a valores con polos complejos
-entre 0,4 y 0,8 es un valor óptimo para zeta, ya que menores a 0,4 tiene un sobrepico muy grande(tiene una ganancia muy grande o banda proporcional muy chica) y mayores a 0,8 responde lentamente porque se aproxima a zeta = 1
-Tiempos de respuesta y estados del sistema
-el tiempo de retardo es un valor de referencia, no se calcula ni se demuestra
-el tiempo de crecimiento es el tiempo que le toma alcanzar el valor deseado por primera vez, en este punto la derivada de y(t)=0
-el tiempo pico es el tiempo que le toma alcanzar el máximo absoluto o sobrepico(este valor máximo es la frecuencia máxima a la cual puede oscilar el sistema, más allá de este valor, se rompe)
-el sistema tiene 2 estados, el transitorio, todo lo que está antes del tiempo de establecimiento, y el estacionario(aquí podemos decir que el sistema alcanzó la estabilidad) todo lo que está después del tiempo de establecimiento
-el tiempo que determina cuando el sistema es estable o no es el tiempo de establecimiento
-los sistemas de primer orden son críticamente amortiguado a sobreamortiguado, si tienen tiempo de establecimiento pero solamente por defecto, no tienen tiempo de crecimiento, pico ni sobrepico, por eso estudiamos de segundo orden subamortiguados
-lo que hace que una onda se amortigue es una exponencial decreciente
-a medida de que yo pido más exactitud el tiempo de establecimiento esta mas lejo del origen
-ver el amortiguamiento para mayor menor e igual a 0,9
+Criterio de Routh: características y limitaciones
+los sistemas marginalmente estables desde el punto de vista del control es inestable
+el criterio de routh necesita que la ecuación característica esté completo expandido e igualado a 0
+las características del criterio de routh es:
+determina la estabilidad absoluta solamente, no su localización
+necesita que el polinomio denominador debe estar completo, todos los coeficientes deben ser reales y deben tener el mismo signo, estas condiciones son necesarias, pero no garantizan que sea estable, por ello se usa el criterio de routh
+si alguna de estas no se cumple podemos decir que el sistema no es estable
+limitaciones:
+solo puede terminar la estabilidad respecto al semiplano izquierdo y derecho, el límite de la estabilidad es el eje jw
+soll me resuelve la estabilidad absoluta, esto no es suficiente también interesa el grado de estabilidad
+solo puede usarse si la ecuación es algebraica, después de esto el criterio no puede aplicarse
+si el sistema resulta inestable, el criterio no nos dice cómo estabilizarlo
+Construcción y análisis de la tabla de Routh
+cuando un coeficiente es 0 es muy probable que el sistema en el mejor de los casos sea marginalmente estable(habrá polos en eje jw) por eso es el límite
+trabajamos con sistemas SISO(una entrada y una salida) también llamados univariable
+si me interesa saber cuantos polos están en el semiplano derecho puedo seguir con el criterio aunque alguna de las condiciones no se cumpla
+para saber esto yo tengo que contar la cantidad de cambio de signo en la primera columna de la tabla de routh
+se completan tantas columnas como orden tenga el sistema, si me faltan término completo con 0, y tantas filas como sea el orden más 1(orden 5, serán 6 filas)
+si todos los signos de la primera columna tienen el mismo signo entonces el sistema es estable
+si hay un cambio de signo o un signo diferente entonces el sistema es inestable
+K sin subíndice es la ganancia del sistema, si fuera K1 es la de g1(elementos anticipativos) K2 que es de g2(planta), K3 que es de H(elementos retroalimentación)
+si solo te pide saber para que valores el sistema es lo menos inestable posible, si la ganancia fuera negativa puedes dejarlo, pero no puedes evitar la inestabilidad
+Estabilidad relativa y desplazamiento de eje
+si yo quiero saber que tan cerca de la inestabilidad está lo que puedo hacer es mover mi eje tantas unidades como yo quiera saber la lejanía del 0 que pueden estar los polos y evaluar la estabilidad de mi sistema de acuerdo al nuevo eje, este estudio se llama estabilidad relativa
+lo que debo hacer es elegir mi nuevo eje  y reemplazo en s por 
+si sale inestable según este nuevo eje es inestable respecto a este nuevo eje, no que el sistema sea inestable, el sistema ya era estable, y la cantidad de polos entre este nuevo eje y el 0 será la cantidad de cambios de signo

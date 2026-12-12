@@ -1,13 +1,13 @@
 {
   "entradas": [
     {
-      "recordatorio": "../guardados/recordatorios/recordatorio-U5.txt",
-      "respuestas": "../guardados/rutas/5 - Parametros que caracterizan a Respuesta Transitoria.txt",
-      "drawio": "E:\\FACULTAD UTN FRT\\4-CUARTO AÑO\\teoria de control\\mapas mentales\\5 - Parametros que caracterizan a Respuesta Transitoria.drawio",
+      "recordatorio": "../guardados/recordatorios/recordatorio-U6.txt",
+      "respuestas": "../guardados/rutas/6 - Estabilidad.txt",
+      "drawio": "E:\\FACULTAD UTN FRT\\4-CUARTO AÑO\\teoria de control\\mapas mentales\\6 - Estabilidad.drawio",
       "resaltar": true,
-      "colores": "rosadoClaro",
+      "colores": "rojo",
       "voz_rutas": true,
-      "imagen_mapa": "E:\\FACULTAD UTN FRT\\4-CUARTO AÑO\\teoria de control\\mapas mentales\\5 - Parametros que caracterizan a Respuesta Transitoria.jpg"
+      "imagen_mapa": "E:\\FACULTAD UTN FRT\\4-CUARTO AÑO\\teoria de control\\mapas mentales\\6 - Estabilidad.jpg"
     }
   ]
 }
