@@ -1,22 +1,13 @@
 {
   "entradas": [
     {
-      "recordatorio": "../guardados/recordatorios/recordatorio-U3.txt",
-      "respuestas": "../guardados/rutas/3 - Estrategias de Control.txt",
-      "drawio": "E:\\FACULTAD UTN FRT\\4-CUARTO AÑO\\teoria de control\\mapas mentales\\3 - Estrategias de Control.drawio",
+      "recordatorio": "../guardados/recordatorios/recordatorio-U5.txt",
+      "respuestas": "../guardados/rutas/5 - Parametros que caracterizan a Respuesta Transitoria.txt",
+      "drawio": "E:\\FACULTAD UTN FRT\\4-CUARTO AÑO\\teoria de control\\mapas mentales\\5 - Parametros que caracterizan a Respuesta Transitoria.drawio",
       "resaltar": true,
-      "colores": "bordo",
+      "colores": "rosadoClaro",
       "voz_rutas": true,
-      "imagen_mapa": "E:\\FACULTAD UTN FRT\\4-CUARTO AÑO\\teoria de control\\mapas mentales\\3 - Estrategias de Control.jpg"
-    },
-    {
-      "recordatorio": "../guardados/recordatorios/recordatorio-U4.txt",
-      "respuestas": "../guardados/rutas/4 - Funcion de Transferencia.txt",
-      "drawio": "E:\\FACULTAD UTN FRT\\4-CUARTO AÑO\\teoria de control\\mapas mentales\\4 - Funcion de Transferencia.drawio",
-      "resaltar": false,
-      "colores": "verdeOscuro",
-      "voz_rutas": true,
-      "imagen_mapa": "E:\\FACULTAD UTN FRT\\4-CUARTO AÑO\\teoria de control\\mapas mentales\\4 - Funcion de Transferencia.jpg"
+      "imagen_mapa": "E:\\FACULTAD UTN FRT\\4-CUARTO AÑO\\teoria de control\\mapas mentales\\5 - Parametros que caracterizan a Respuesta Transitoria.jpg"
     }
   ]
 }

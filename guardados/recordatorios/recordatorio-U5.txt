@@ -1,58 +1,64 @@
 subT ANALISIS RESPUESTA UN SISTEMA 2º ORDEN CON POLOS COMPLEJOS
-que representa y(t) en respuesta transitoria 2do orden? + respuesta transitoria, plano real & 1
-que determinan parametros de y(t) en sistema 2do orden? + estabilidad, tipo comportamiento & 2
-a que sistemas se generaliza analisis de 2do orden? + sistemas, orden general & 3
-por que se analizan sistemas 2do orden y no 1er orden? + susceptibles, tener parametros & 4
-como son polos y amortiguamiento en sistema 1er orden? + polos reales, criticamente, sobreamortiguados & 5, 6
-como se acerca respuesta 1er orden sin sobrepico? + por defecto, valores menores & 7, 8
-que parametros describen dinamica de sistema 2do orden? + zeta, wn & 11
-que es zeta en sistema 2do orden con polos complejos? + amortiguamiento relativo, angulo & 12
-que representa wn en sistema 2do orden polos complejos? + frecuencia natural, distancia origen & 13
-por que wn es periodica en sistema 2do orden? + sinusoidal pura, cosenoidal & 14
-que es wd en sistema 2do orden con polos complejos? + frecuencia angular, oscilacion amortiguada & 15
-por que wd no es periodica en respuesta y(t)? + amortiguada, no repite, ciclica & 16, 17
-que afectan variaciones de zeta y wn en FT 2do orden? + raices, ecuacion caracteristica, denominador & 18
-como se relacionan zeta y angulo phi en polos complejos? + cos phi, origen, polo & 19
-cual es la parte real sigma de un polo complejo 2do orden? + sigma, zeta wn & 21
-cual es parte imaginaria wd de un polo complejo 2do orden? + wd, wn & 22
+que es la respuesta transitoria y(t) de un sistema? + inversa, laplace, tiempo, salida & 1
+en que plano estan los parametros zeta, wn y wd? + plano complejo & 2
+el analisis de 2do orden se limita solo a ese orden? + generalizar, orden, general & 3
+a que se refiere el orden en sistemas de 2do orden? + cantidad, polos, P(s) & 4
+por que analizamos sistemas de 2do orden en transitoria? + parametros, generalizar, sencillos & 5
+que polos caracterizan al sistema 1er orden y parametros? + polos, reales, no, parametros & 6
+como se amortigua 1er orden y que parametro tiene? + criticamente, sobreamortiguado, establecimiento, defecto & 7
+como es el tiempo establecimiento en 1er orden vs 2do? + defecto, menores, todos, parametros & 8
+con que parametros se describe dinamica de 2do orden? + zeta, wn, parametros, sistema & 11
+que representan G(s), P(s) y Y(s) en sistema 2do orden? + planta, lazo cerrado, entrada & 12
+que es zeta y como se expresa analiticamente en 2do orden? + amortiguamiento, coeficiente, decrezca, coseno & 13
+por que interesa zeta y que signo debe tener en 2do orden? + tipo, respuesta, positivo, polos & 14
+que es wn y que representa geometricamente en 2do orden? + natural, periodica, senoidal, radial & 15, 16
+que es wd en analisis de sistemas de 2do orden? + angular, amortiguada, distinto, cero & 17
+por que wd no es estrictamente una frecuencia en y(t)? + no, periodica, repite, ciclica & 18, 19
+que afectan las variaciones de zeta y wn en la FT? + raices, ecuacion, caracteristica, denominador & 20
+que es phi en zeta igual cos phi y por que no positiviza? + angulo, polo, positivos, inestable & 21
+como se definen wn, sigma y wd del polo complejo? + distancia, origen, real, imaginaria & 22, 23, 24
+en que forma se reescriben raices s1 y s2 de 2do orden? + binomica, compleja, real, imaginaria & 25
 
-subT UBICACION GEOMETRICA ζ Y SU MAGNITUD
-a que amortiguamiento corresponde semiplano izquierdo s? + positivo, sigma, zeta & 24
-por que es estable sistema con amortiguamiento positivo? + valor final, exponenciales, cero & 25, 26
-entre que valores esta zeta con polos complejos? + 0, 1, polos complejos & 27
-que ocurre en semiplano derecho del plano s? + amortiguamiento negativo, crece, inestable & 28, 29
-a que amortiguamiento corresponde el eje imaginario s? + nulo & 30
-como es respuesta y estabilidad con amortiguamiento cero? + oscilacion permanente, marginalmente estable & 31
-de que depende la magnitud real en ubicacion de zeta? + cos phi, wn & 32
-que parametros cambian a medida que varia zeta? + varia phi, varia sigma & 33
+subT UBICACION GEOMETRICA ZETA Y SU MAGNITUD
+a que amortiguamiento corresponde semiplano izquierdo? + amortiguamiento, positivo, sigma, zeta & 26
+que produce amortiguamiento positivo en la estabilidad? + constante, estacionario, estable, cero & 27, 28
+que valor toma zeta en cuadrante 1 y 3 y por que? + 0, 1, polos complejos & 29
+que implica el semiplano derecho en ubicacion de zeta? + negativo, crece, limite, inestable & 30, 31
+a que amortiguamiento corresponde el eje imaginario? + nulo, zeta, sigma, cero & 32
+que resulta de un amortiguamiento cero en el plano s? + oscilacion, permanente, marginalmente, puros & 33
+de que es relacion la magnitud real en ubicacion de zeta? + relacion, cos, phi, wn & 34
+que varia a medida que varia zeta en ubicacion geometrica? + varia, phi, sigma & 35
 
-subT UBICACION GEOMETRICA RAICES 1 SISTEMA 2º ORDEN CONFORME VARIA ζ
-por que es importante zeta en sistema 2do orden? + respuesta transitoria, tipo polo & 34
-que forma toma FT si parte real es cero al variar zeta? + s2+wd2, cosenoidal pura & 35
-que sistema tipico tiene polos imaginarios puros? + ON/OFF, banda muerta, permanente & 36
-como es respuesta y polos de sistema 2do orden si zeta > 1? + sobreamortiguada, polos reales, distintos & 37
-como es respuesta y polos de sistema 2do orden si zeta = 1? + criticamente amortiguada, reales iguales & 39
-como son polos y respuesta 2do orden si zeta = 0? + imaginarios puros, eje jw & 40
-por que no decae respuesta transitoria cuando zeta = 0? + sin factor exponencial, amortiguador & 41
-que rango de zeta corresponde a respuesta subamortiguada? + subamortiguada & 42
-por que se estudia respuesta transitoria con escalon? + facil generar, cualquier entrada & 43, 44
+subT UBICACION GEOMETRICA RAICES 1 SISTEMA 2º ORDEN CONFORME VARIA ZETA
+por que es importante zeta para la respuesta transitoria? + tipo, respuesta, relacion, polo & 36
+que ocurre en FT de 2do orden si la parte real es cero? + cero, cosenoidal, pura & 37
+como se comporta un sistema con polos imaginarios puros? + permanente, ON/OFF, banda muerta & 38
+como es la respuesta y los polos cuando zeta mayor a 1? + sobreamortiguada, reales, distintos & 39
+como es respuesta, polos y velocidad cuando zeta es 1? + criticamente, multiples, iguales, veloz & 41
+como es la respuesta y polos cuando zeta es igual a 0? + indefinidamente, imaginarios, puros, eje & 42
+por que no decae transitoria con zeta 0 y a que equivale? + exponencial, amortiguador, permanente, ON/OFF & 43, 44
+cual es el caso de interes segun el valor de zeta? + subamortiguada, 0, zeta, 1 & 45
+por que se estudia respuesta transitoria con escalon? + facil, drastica, cualquier, entrada & 46, 47
 
 subT PARAMETROS RESPUESTA TRANSITORIA
-que es el tiempo de retardo tr en respuesta transitoria? + mitad, valor final, primera & 45
-que es tiempo de crecimiento tc en respuesta transitoria? + valor final & 46
-que rango de tc se usa en sub y sobreamortiguados? + 0%-100% subamortiguado, sobreamortiguado & 47, 48
-que es el tiempo pico tp en respuesta transitoria? + primer pico, sobreimpulso & 49
-por que es importante el maximo absoluto en tiempo pico? + frecuencia resonancia, se rompe & 50
-que es el sobrepico maximo sp en respuesta transitoria? + pico maximo, desde unidad & 51
-cuando se usa el sobreimpulso porcentual maximo? + valor final, difiere unidad & 52
-como se mide magnitud del sobrepico respecto al deseado? + por arriba, valor deseado & 53
-que ocurre en el pico maximo de respuesta transitoria? + amplitud maxima, frecuencia resonancia & 54
-que es tiempo establecimiento ts en respuesta transitoria? + mantenerse, rango, 2%, 5% & 55
-de que depende el criterio de porcentaje de error en ts? + objetivos diseno, sistema & 56
-que es estado transitorio respecto al tiempo ts? + antes, tiempo establecimiento & 57
-como se obtiene porcentaje de error para calcular ts? + valor referencia, no calcula & 58
+que es el tiempo de retardo tr y si se calcula? + mitad, valor final, referencia & 48, 49
+que es el tiempo de crecimiento tc en transitoria? + 10-90%, 5-95%, 0-100%, final & 50
+que rango de tc se usa en sub y sobreamortiguados? + subamortiguados, 0-100%, sobreamortiguados, 10-90% & 51, 52
+que ocurre en el punto del tiempo de crecimiento tc? + deseado, primera, derivada, 0 & 53
+que es el tiempo pico tp y que pasa si se supera? + primer, pico, maximo, rompe & 54, 55
+que es el sobrepico maximo Sp en respuesta transitoria? + pico, maximo, medido, unidad & 56
+que se usa si el valor final estabilizado difiere de 1? + sobreimpulso, porcentual, maximo & 57
+que magnitud expresa el sobrepico maximo Sp? + magnitud, arriba, deseado, oscila & 58
+que ocurre en el pico maximo respecto a resonancia? + amplitud, maxima, absorcion, resonancia & 59
+que es el tiempo de establecimiento ts y su rango? + mantenerse, rango, porcentaje, 2%-5% & 60
+de que depende el porcentaje de error en tiempo ts? + criterio, objetivos, diseno, sistema & 61
+que dos estados separa el tiempo de establecimiento ts? + transitorio, antes, estacionario, despues & 62
+que determina ts con mayor exactitud y si se calcula? + estable, lejos, origen, referencia & 63, 64
 
 subT ESPECIFICACIONES RESPUESTA TRANSITORIA
-que caracteristicas tiene respuesta transitoria deseable? + complejos conjugados & 59
-que ocurre si zeta < 0,4 o zeta > 0,8 en especificaciones? + excesivo sobreimpulso, responde lentamente & 60
-cuales son requisitos fundamentales de sistema de control? + rapidez respuesta, adecuado amortiguamiento & 61, 62
+que caracteriza a una respuesta transitoria deseable? + complejos, conjugados, 0.4, 0.8 & 65
+por que zeta entre 0.4 y 0.8 es optimo en transitoria? + sobrepico, grande, responde, lentamente & 66
+que requisitos fundamentales debe tener sistema control? + rapidez, respuesta, adecuado, amortiguamiento & 67, 68
+como se relaciona zeta con la ganancia en transitoria? + inversamente, raiz, ganancia, oscilatorio & 69
+para que entrada rige esta respuesta transitoria? + escalon, unitario, rampa, distinto & 70
+que hace que una onda se amortigue en transitoria? + exponencial, decreciente & 71

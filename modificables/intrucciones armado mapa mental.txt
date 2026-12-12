@@ -353,6 +353,7 @@ que afecta a la parte derivativa del PID? + ruido, pequenas & 63
   - **Ubicacion de lo nuevo:** inserta cada pregunta nueva dentro del `subT` que le corresponda, respetando el orden ascendente de los numeros de `RUTA`. Si ese `subT` no existe en el recordatorio, insertalo en la posicion que le corresponda segun el orden del archivo original.
   - Si no hay ninguna pregunta nueva valida, devuelve el recordatorio original tal cual.
   - No agregues comentarios, marcas ni indicaciones de cuales preguntas son nuevas.
+  - En caso de que superes el limite de caracteres da un avisa y no generes las tarjetas, pon "eliminar imagenes para generar tarjetas"
 
 }
 

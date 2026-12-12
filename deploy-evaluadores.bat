@@ -88,6 +88,9 @@ if not errorlevel 1 set "VOZ_EXISTE=1"
 
 if "!VOZ_EXISTE!"=="1" (
     git add -- "%CARPETA_VOZ%/"
+    echo.
+    echo la carpeta \voz se añadio correctamente
+    echo.
     if errorlevel 1 (
         echo.
         echo ERROR: No se pudo agregar la carpeta %CARPETA_VOZ%/.

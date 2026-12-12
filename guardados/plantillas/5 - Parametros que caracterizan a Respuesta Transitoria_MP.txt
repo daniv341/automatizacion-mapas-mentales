@@ -1,4 +1,25 @@
-subT ANALISIS RESPUESTA UN SISTEMA 2º ORDEN CON POLOS COMPLEJOS
+temaP PARAMETROS QUE CARACTERIZAN A RESPUESTA TRANSITORIA
+
+subT ANALISIS RESPUESTA UN SISTEMA 2º ORDEN CON POLOS COMPLEJOS
+la rta transitoria
+es y(t),
+es cómo responde mi sistema
+en plano real
+
+Es salida y(t) y
+que vamos a ver
+son qué parámetros
+caracterizan y
+sobre qué parámetros podemos decir
+que mi sistema es
+estable o
+inestable
+qué parámetros
+determinan ese tipo estabilidad y
+más importante tipo comportamiento
+que puede tener
+mi sistema
+
 Se considera
 1 sistema segundo orden,
 aunque se puede generalizar
@@ -6,11 +27,55 @@ para sistemas orden general
 
 sí se tiene
 siguiente sistema segundo orden
+<imagen>
+Vamos a analizar sistemas segundo orden
+porque son susceptibles
+tener parámetros,
+obviamos primer orden
+porque estos tienen 1 respuesta
+que si bien
+nos permite interpretar parámetros
+no me permite estudiarlos
+
+el sistema 1er orden
+es característico polos reales
+(no importa si son
+múltiples o
+simples)
+estos no tienen parámetros
+
+los sistemas 1er orden
+son críticamente amortiguados o
+sobreamortiguados,
+no tienen parámetros
+
+No tienen tiempo
+establecimiento,
+pico,
+sobrepico
+
+No tienen tiempo establecimiento y
+si tienen tiempo establecimiento
+nunca será por exceso
+siempre va a ser por defecto
+(por debajo,
+siempre se acercan
+por valores menores).
+En 2do orden
+si podemos
+estudiar todos parámetros
+Además son mucho más sencillos y
+normalmente
+se pueden generalizar
+para sistemas orden inferior
 
 Obtenemos su Función Transferencia:
+<imagen>
+<imagen>
 
 Por tanto,
 su Función Transferencia es
+<imagen>
 
 comportamiento dinámico
 1 Sistema Segundo Orden
@@ -38,6 +103,12 @@ siendo analíticamente
 distancia que existe
 del origen al Polo;
 
+ωn si es periódica
+por ser una sinusoidal pura
+(o cosenoidal
+dependiendo
+como se estudie)
+
 ωd se llama
 frecuencia angular oscilación amortiguada,
 es decir,
@@ -45,6 +116,30 @@ frecuencia angular oscilación
 a cual sistema oscila
 cuando amortiguamiento
 es distinto cero
+<imagen>
+Pero a fines estudio
+le llamamos frecuencia
+
+Que estrictamente
+no es una frecuencia
+porque no es una función periódica,
+entonces
+no se puede hablar frecuencia
+(por ejemplo seno
+es periódica y
+tiene una frecuencia,
+repite sus valores
+por intervalo tiempo)
+ωd no repite mismo valor,
+si a una onda sinusoidal la amortiguo
+no va a repetir nunca
+más 1 o 1
+porque está amortiguada
+
+Con ωd mi y(t)
+que obtengo
+no es periódica,
+es cíclica
 
 Es importante discutir valores
 en que se mueven
@@ -57,9 +152,11 @@ afectan
 raíces ecuación característica
 del Polinómio denominador
 Función Transferencia
-es decir las raices
-dos raíces pueden expresarse como:
 
+es decir las raices
+<imagen>
+dos raíces pueden expresarse como:
+<imagen>
 donde
 1
 ζ = cos φ,
@@ -89,10 +186,12 @@ forma binómica variable compleja s,
 donde ζ ω
 representa parte real y
 parte imaginaria
+<imagen>
 
 parámetro ωd representa
 representa parte real y
 parte imaginaria
+<imagen>
 
 subT Ubicación Geométrica ζ y su magnitud
 1
@@ -102,6 +201,7 @@ corresponde al amortiguamiento positivo
 factor amortiguamiento sigma o
 relación amortiguamiento ζ
 es positivo)
+<imagen>
 
 amortiguamiento positivo
 causa que respuesta
@@ -114,6 +214,10 @@ sistema es estable
 pues términos exponenciales
 tenderán a cero
 cuanto t→infinito
+
+En cuadrante 1 y 3
+ζ está entre 0 y 1
+porque tengo polos complejos
 
 2
 semiplano derecho del Plano s
@@ -143,7 +247,36 @@ su parte real
 igual a cero,
 donde s=± jω
 
+la magnitud real
+es una relación
+entre cos φ y ωn
+
+A medida que varia ζ
+varia φ y
+varia σ
+
 subT Ubicación Geométrica Raices 1 Sistema 2º Orden conforme varía ζ
+ζ es importante
+porque me da tipo rta transitoria y
+esta no solo depende ζ
+si no que es una relación estrecha
+entre ζ y tipo polo
+<imagen>
+
+Cuando escribimos una FT
+es (sσ)² ωd²;
+si parte real es cero
+queda s² ωd²
+y sería una cosenoidal pura
+
+Cuando tengo imaginarios puros
+(parte real cero)
+tengo una senoidal pura y
+una senoidal pura
+oscila forma permanente,
+este es típico comportamiento
+1 sistema ON/OFF con banda muerta
+
 1
 Si ζ > 1
 entonces respuesta del sistema
@@ -151,6 +284,18 @@ es sobreamortiguada,
 corresponde a polos
 reales y
 distintos
+
+Se puede particularizar
+analisis todos valores posibles
+pueda tomar ζ
+y su comportamiento
+<imagen>
+<imagen>
+<imagen>
+<imagen>
+<imagen>
+<imagen>
+<imagen>
 
 2
 Si ζ = 1
@@ -177,6 +322,10 @@ parte real del polo es cero
 y el mismo se ubica
 sobre eje imaginario jω
 
+al no haber factor exponencial amortiguador
+respuesta transitoria
+no decae ni extingue
+
 4
 nuestro caso interés
 es cuando respuesta del sistema
@@ -198,11 +347,6 @@ a una entrada escalón,
 responderá bien
 a cualquier entrada
 
-Se puede particularizar
-analisis todos valores posibles
-pueda tomar ζ
-y su comportamiento
-
 subT PARAMETROS RESPUESTA TRANSITORIA
 1
 Tiempo Retardo tr:
@@ -211,6 +355,7 @@ que tarda respuesta
 en alcanzar
 mitad del valor final
 por primera vez
+<imagen>
 
 2
 Tiempo Crecimiento tc:
@@ -237,18 +382,36 @@ Es tiempo requerido
 para que respuesta alcance
 primer pico sobreimpulso
 
+importancia ese máximo absoluto,
+es que es frecuencia máxima resonancia
+a la cual
+puede oscilar sistema,
+por arriba ese valor
+sistema se rompe
+
 4
 Sobrepico Máximo Sp:
 Es valor
 pico máximo curva respuesta
 medido desde unidad
 Que se define
+<imagen>
 
 Si
 valor final estabilizado respuesta
 difiere unidad,
 se suele utilizar
 sobreimpulso porcentual máximo
+
+Es magnitud por arriba del valor deseado
+a la cual
+oscila sistema
+
+el pico máximo
+es donde decimos
+que alcanza amplitud máxima
+y es donde comienza
+mayor absorción frecuencia resonancia
 
 5
 Tiempo Establecimiento ts:
@@ -263,12 +426,22 @@ con una magnitud especificada
 por porcentaje absoluto
 del valor final
 (se toma 2% al 5%)
+Estado estacionario:
+A partir del tiempo establecimiento
 
 criterio para fijar
 porcentaje error a utilizar
 depende objetivos
 diseño del sistema
 en cuestión
+
+Estado transitorio:
+Todo que está antes
+del tiempo establecimiento
+
+Valor referencia,
+no se calcula
+ni se demuestra
 
 subT ESPECIFICACIONES RESPUESTA TRANSITORIA
 Generalmente
@@ -278,6 +451,7 @@ es aquel que
 tiene polos complejos conjugados,
 con una relación amortiguamiento
 entre 0,4 y 0,8
+<imagen>
 
 Ya que valores pequeños
 ζ (ζ < 0,4)
@@ -286,14 +460,21 @@ en respuesta transitoria,
 mientras que
 1 sistema
 con 1 valor grande
-ζ (ζ > 0,8)
+ζ (ζ < 0,8)
 responde lentamente
 
 Un sistema control
 debe tener
 como requisito fundamental
 su rapidez respuesta y
+
 un adecuado amortiguamiento
 (incluso en algunas aplicaciones
 no se tolera ninguna oscilación)
+
+ζ es inversamente proporcional a raíz ganancia;
+por eso,
+al subir mucho ganancia,
+ζ cae hacia cero y
+sistema se vuelve muy oscilatorio
 

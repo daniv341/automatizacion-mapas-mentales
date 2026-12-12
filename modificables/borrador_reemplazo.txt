@@ -1,210 +1,162 @@
-~imP la función transferencia
-imP es 1 relación funcional
-imP entre 2 transformadas laplace
+~imP la respuesta transitoria es y(t)
+imP es transformada inversa laplace,
+imP es como responde sistema 
+imP en tiempo(plano real) o
+imP salida
 
-~imP la expansión fracciones parciales
-imP me permite 
-imP ver polos y
-imP expandir 
-imP esa función racional 
-imP en función del cálculo residuos
-imP (residuos 
-imP polos simples y
-imP polos múltiples)
+~comP analizamos sistemas 2do orden,
+comP son susceptibles tener parámetros,
+comP además orden superior
+comP se pueden generalizar
+comP para 2do orden
+comP ya que son mucho más sencillos
 
-~imP el valor inicial
-imP es que función que representa 
-imP a dinámica del sistema
-imP cuando t tiende a 0 
-comP punto inicial mi función 
-comP en plano real
-comP es mi punto final mi función 
-comP en plano complejo
+~deF hablar orden 
+deF se refiere a cantidad polos
+deF (osea P(s))
 
-~imP el valor final
-imP es que función que representa 
-imP a dinámica del sistema
-imP cuando t tiende a 0 
-comP punto final mi función 
-comP en plano real
-comP es mi punto inicial mi función 
-comP en plano complejo
+~deF G(s) es planta,
+deF P(s) es lazo cerrado,
+deF Y(s) es del sistema incluido su entrada
 
-~imP r(t) es entrada al sistema,
-clasS existen 3 tipos particulares
-clasS que son muy usadas,
-deF se les conoce como 
-deF funciones singularidad,
-caR se usa para estudiar 
-caR respuesta del sistema
+~cuR los 1er orden
+cuR tienen una respuesta
+cuR que no nos sirven,
+cuR nos permite interpretarlos 
+cuR pero no estudiarlos
 
-~imP paso o escalón unitario 
-caR todas sus condiciones iniciales 
-caR son 0,
-caR esta es más agresiva
-caR porque le pide que alcance 100% entrada 
-caR en su salida,
-caR imprime 100% energía y
-caR no se extingue (100%),
-comP si es estable a esta entrada 
-comP sera para otras 2 tambien y
-comP para cualquier otra
+~comP los parámetros respuesta transitoria
+comP se obtienen parámetros función transferencia,
+comP son parámetros totalmente diferentes
 
-~imP Impulso unitario:
-deF impulso unitario descarga 100% energía y
-deF desaparece,
-caR oscila hasta que vuelva al reposo 
-caR forma fácil
+~imP zeta es relación amortiguamiento,
+imP es 1 coeficiente que me dice
+imP como se amortigua sistema,
+imP eso te dará 
+imP frecuencia del amortiguamiento y
+imP amplitud del amortiguamiento,
+imP es relación que existe
+imP entre 
+imP frecuencia natural no amortiguada y
+imP su amortiguamiento
+imP (esto sirve para que función 
+imP decrezca y
+imP tiende a 0),
+caR analiticamente es coseno del angulo
 
-~imP Rampa:
-deF rampa es una línea recta
-deF que va creciendo 
-deF en forma proporcional
-deF hasta entregar 100% energía,
-caR lo hace de a poco,
-caR sistema no recibirá 100% energía,
-caR no es tan agresiva,
-caR no entrega golpe 
-caR pero tampoco deja de impactar
+~comP nos interesa zeta
+comP porque nos da tipo respuesta del sistema,
+caR siempre es positivo,
+caR si es negativo te da polos
+caR con parte real positivo
 
-~imP la función transferencia
-imP es 1 modelo matemático,
-caR también se puede analizar
-caR como 1 modelo gráfico,
-deF se trata transformada laplace 
-deF salida sobre entrada
+~imP phi es ángulo entrada
+imP con polo complejo,
+comP no se positiviza ángulo
+comP porque ángulos positivos
+comP corresponden a polos complejos
+comP con parte real positiva(inestable)
 
-~cuR aclaración R(s) y Y(s) 
-cuR no son entrada y salida 
-cuR sino función transferencia cada de una y
-cuR P(s) es función transferencia planta
+~imP omega sub n frecuencia natural no amortiguada,
+imP es frecuencia a la cual
+imP oscila sistema en caso 
+imP de que no exista zeta o sea cero,
+cuR esta si es una frecuencia
+cuR porque es 1 senoidal pura,
+caR es distancia radial entre 
+caR origen y
+caR polo complejo
 
-~deF y(t)
-deF como sabemos es salida
+~imP omega sub d frecuencia natural amortiguada,
+imP es frecuencia a la cual
+imP oscila sistema
+imP cuando amortiguamiento fuera distinto 0,
+cuR no es una frecuencia,
+cuR ya que no es periódica,
+caR es magnitud parte imaginaria 
+caR del polo complejo
 
-~comP aplicamos transformada laplace
-comP para resolver ec diferenciales 
-comP en plano real,
-comP volverlas complejas,
-comP resolverlas 
-comP luego volver al plano real
-comP con transformada inversa
-cuR (no se le puede aplicar 
-cuR a cualquier ec diferencial transformada laplace,
-cuR hay condiciones)
+~caR los parametros
+caR zeta,
+caR omega sub n y 
+caR omega sub d 
+caR estan en plano complejo
 
-~comP si se trata una ec diferencial 
-comP quiere decir que hay 1 movimiento
-comP (hay una derivada)
-comP por lo cual sistema
-comP es dinámico 
-comP debido a que hay una variación
+~cuR la respuesta transitoria 
+cuR abajo es para una entrada 
+cuR en escalón unitario,
+cuR si fuera una rampa o impulso 
+cuR sería totalmente distinto
 
-~imP en teoría control 
-imP función transferencia
-imP es estudio y comportamiento planta
-imP entendiendo dinámica salida
-imP con respecto a dinámica entrada,
-cuR no te dice como esta conformado 
-cuR solamente comportamiento
+~caR es mucho más veloz
+caR que sobreamortiguado
 
-~comP puedo estudiar 
-comP dinámica del sistema
-comP para obtener como es salida
-comP ya que al excitarlo
-comP con distintas entradas y
-comP ver salida,
-comP ya se que salida
-comP es producto entre 
-comP entrada
-comP con planta
+~cuR (es oscilatorio permanente,
+cuR sería 1 on off
+cuR con banda muerta)
 
-~comP de igual forma
-comP si no tengo planta,
-comP con su salida y su entrada 
-comP yo puedo averiguarlo,
-comP ya que se que planta
-comP es relación dinámica
-comP salida
-comP con entrada
+~imP entre 0,4 y 0,8
+imP es 1 valor óptimo para zeta,
+comP ya que menores a 0,4
+comP tiene 1 sobrepico muy grande
+comP (tiene 
+comP una ganancia muy grande o
+comP banda proporcional muy chica) y
+comP mayores a 0,8
+comP responde lentamente
+comP porque se aproxima a zeta = 1
 
-~comP la entrada me me permite
-comP estudiar comportamiento,
-comP pero entrada no constituye 
-comP 1 condicionante para 
-comP constitución física y
-comP conceptual planta
+~deF el tiempo retardo
+deF es 1 valor referencia,
+cuR no se calcula 
+cuR ni se demuestra
 
-~caR el polo simple 
-caR se puede calcular forma grafica y analitica,
-caR multiple solo forma analitica y
-caR complejo solo en forma gráfico,
-imP función transferencia 
-imP es una propiedad intrínseca 
-imP al sistema
+~imP el tiempo crecimiento
+imP es tiempo que le toma alcanzar 
+imP valor deseado
+imP por primera vez,
+caR en este punto derivada y(t)=0
 
-~caR la función transferencia 
-caR solo queda limitada a ec diferenciales 
-caR ordinarias,
-caR lineales,
-caR y invariantes en tiempo
+~imP el tiempo pico
+imP es tiempo que le toma alcanzar 
+imP máximo absoluto o
+imP sobrepico
+cuR (este valor máximo
+cuR es frecuencia máxima 
+cuR a la cual puede oscilar sistema,
+cuR más allá este valor,
+cuR se rompe)
 
-~caR para nosotros todos sistemas
-caR parten desde reposo,
-caR todas sus condiciones iniciales 
-caR son iguales a 0
+~imP el sistema
+imP tiene 2 estados,
+deF transitorio,
+deF todo que está antes del tiempo establecimiento,
+deF y estacionario
+deF (aquí podemos decir 
+deF que sistema alcanzó estabilidad) 
+deF todo que está después del tiempo establecimiento
 
-~comP si a misma entrada 
-comP tengo distinta salida 
-comP sistema es completamente distinto,
-comP pero si a misma entrada 
-comP tengo misma salida 
-comP función transferencia es similar
+~imP el tiempo que determina
+imP cuando sistema
+imP es estable o
+imP no 
+imP es tiempo establecimiento
 
-~cuR si entrada es impulso unitario
-cuR entonces queda Y(s)=P(s)
+~caR los sistemas primer orden
+caR son críticamente amortiguado a sobreamortiguado,
+caR si tienen tiempo establecimiento 
+caR pero solamente por defecto,
+caR no tienen 
+caR tiempo crecimiento,
+caR pico ni
+caR sobrepico,
+comP por eso estudiamos 
+comP segundo orden subamortiguados
 
-~imP se estudia estabilidad sistemas 
-imP solamente desde función transferencia planta,
-imP más específicamente polos,
-imP es decir
-imP hay que mirar su denominador
+~comP lo que hace que una onda 
+comP se amortigue
+comP es una exponencial decreciente
 
-~cuR la única posibilidad por la cual 
-cuR 1 diagrama polos y ceros 
-cuR tenga 1 cero en origen 
-cuR es porque genera entrada
-cuR (mejor dicho R(s) 
-cuR pero se suele decir que es entrada),
-caR se representa con una X
-
-~cuR si entrada 
-cuR no genera polos
-cuR entonces 
-cuR se trata del impulso unitario
-
-~comP para calcular ganancia 
-comP me llevo de 
-comP estabilidad del sistema y
-comP teorema del valor final
-
-~imP el residuo del escalón 
-imP siempre debe ser 1,
-imP si no es asi,
-imP hiciste mal
-
-~textS para sacar ángulo del polo
-textS complejo
-
-~imP Representaciones y formas canónicas
-
-~textS todas formas
-textS representar función transferencia
-
-~imP el signo mas 
-imP en forma canónica 
-imP es retroalimentación negativa
-imP (corresponde con -b) y
-imP signo menos
-imP es retroalimentación positiva
-imP (corresponde con +b)
+~comP a medida que yo pido más exactitud 
+comP tiempo establecimiento
+comP esta mas lejo del origen

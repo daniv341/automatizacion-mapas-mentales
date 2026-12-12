@@ -1,43 +1,33 @@
-la función de transferencia es un relación funcional entre 2 transformadas de laplace
-la expansión de fracciones parciales me permite ver los polos y expandir esa función racional en función del cálculo de los residuos(residuos polos simples y polos múltiples)
-el valor inicial es que la función que representa a la dinámica del sistema cuando t tiende a 0 el punto inicial de mi función en el plano real es mi punto final de mi función en el plano complejo
-el valor final es que la función que representa a la dinámica del sistema cuando t tiende a 0 el punto final de mi función en el plano real es mi punto inicial de mi función en el plano complejo
-  
-r(t) es la entrada al sistema, existen 3 tipos particulares que son muy usadas, se les conoce como funciones de singularidad, se las usa para estudiar la respuesta del sistema
-Paso o escalón unitario: el paso o escalón unitario todas sus condiciones iniciales son 0, esta es la más agresiva porque le pide que alcance el 100% de la entrada en su salida, imprime el 100% de la energía y no se extingue (el 100%), si es estable a esta entrada lo sera para las otras 2 tambien y para cualquier otra
-
-Impulso unitario: impulso unitario descarga el 100% de la energía y desaparece, oscila hasta que vuelva al reposo de forma fácil
-  
-Rampa: la rampa es una línea recta que va creciendo en forma proporcional hasta entregar el 100% de la energía, lo hace de a poco, el sistema no recibirá el 100% de la energía, no es tan agresiva, no la entrega de golpe pero tampoco deja de impactar
-  
-
-Polos, ceros y estabilidad
-la función de transferencia es un modelo matemático, también se puede analizar como un modelo gráfico, se trata de la transformada de laplace de la salida sobre la de entrada
-aclaración R(s) y Y(s) no son la entrada y la salida sino la función de transferencia de cada una y P(s) es la función de transferencia de la planta
-y(t) como sabemos es la salida
-aplicamos transformada de laplace para resolver ec diferenciales en el plano real , volverlas complejas, resolverlas luego volver al plano real con la transformada inversa(no se le puede aplicar a cualquier ec diferencial la transformada de laplace, hay condiciones)
-si se trata de una ec diferencial quiere decir que hay un movimiento(hay una derivada) por lo cual el sistema es dinámico debido a que hay una variación
-en teoría de control la función de transferencia es el estudio y comportamiento de la planta entendiendo la dinámica de la salida con respecto a la dinámica de la entrada, no te dice como esta conformado solamente el comportamiento
-puedo estudiar la dinámica del sistema para obtener como es la salida ya que al excitarlo con distintas entradas y ver la salida, ya se que la salida es el producto entre la entrada con la planta
-de igual forma si no tengo la planta, con su salida y su entrada yo puedo averiguarlo, ya que se que la planta es la relación de la dinámica de la salida con la entrada
-la entrada me me permite estudiar el comportamiento, pero la entrada no constituye un condicionante para la constitución física y conceptual de la planta
-el polo simple se puede calcular de forma grafica y analitica, el multiple solo de forma analitica y el complejo solo en forma gráfico, la función de transferencia es una propiedad intrínseca al sistema
-la función de transferencia solo queda limitada a ec diferenciales ordinarias, lineales, y invariantes en el tiempo
-para nosotros todos los sistemas parten desde el reposo, todas sus condiciones iniciales son iguales a 0
-si a la misma entrada tengo distinta salida el sistema es completamente distinto, pero si a la misma entrada tengo misma salida la función de transferencia es similar
-
-si la entrada es el impulso unitario entonces queda Y(s)=P(s)
-se estudia la estabilidad de los sistemas solamente desde la función de transferencia de la planta, más específicamente los polos, es decir hay que mirar su denominador
-la única posibilidad por la cual un diagrama de polos y ceros tenga un cero en el origen es porque lo genera la entrada(mejor dicho R(s) pero se suele decir que es la entrada), se la representa con una X 
-si la entrada no genera polos entonces se trata del impulso unitario
-para calcular la ganancia me llevo de la estabilidad del sistema y el teorema del valor final
-el residuo del escalón siempre debe ser 1, si no es asi, lo hiciste mal
-
-para sacar el ángulo del polo complejo
+Respuesta transitoria y orden del sistema
+la respuesta transitoria es y(t) es la transformada inversa de laplace, es como responde el sistema en el tiempo(plano real) o salida
+analizamos sistemas de 2do orden, son susceptibles de tener parámetros, además los de orden superior se pueden generalizar para 2do orden ya que son mucho más sencillos
+hablar de orden se refiere a la cantidad de polos(osea P(s))
+G(s) es de la planta, P(s) es la de lazo cerrado, Y(s) es la del sistema incluido su entrada
+los de 1er orden tienen una respuesta que no nos sirven, nos permite interpretarlos pero no estudiarlos
+Parámetros del sistema y frecuencia
+los parámetros de la respuesta transitoria se obtienen de los parámetros de la función de transferencia, son parámetros totalmente diferentes
+zeta es la relación de amortiguamiento, es un coeficiente que me dice como se amortigua el sistema, eso te dará la frecuencia del amortiguamiento y la amplitud del amortiguamiento, es la relación que existe entre la frecuencia natural no amortiguada y su amortiguamiento(esto sirve para que la función decrezca y tiende a 0), analiticamente es el coseno del angulo
+nos interesa zeta porque nos da el tipo de respuesta del sistema, siempre es positivo, si es negativo te da polos con parte real positivo
+phi es el ángulo de la entrada con el polo complejo, no se positiviza el ángulo porque ángulos positivos corresponden a polos complejos con parte real positiva(inestable)
+omega sub n frecuencia natural no amortiguada, es la frecuencia a la cual oscila el sistema en caso de que no exista zeta o sea cero, esta si es una frecuencia porque es un senoidal pura, es la distancia radial entre el origen y el polo complejo
+omega sub d frecuencia natural amortiguada, es la frecuencia a la cual oscila el sistema cuando el amortiguamiento fuera distinto de 0, strictly no es una frecuencia, ya que no es periódica, es la magnitud de la parte imaginaria del polo complejo
+zeta, omega sib n y omega sub d estan en el plano complejo
+la respuesta transitoria de abajo es para una entrada en escalón unitario, si fuera una rampa o impulso sería totalmente distinto
   
 
-Representaciones y formas canónicas
-todas las formas de representar la función de transferencia
-  
-
-el signo mas en la forma canónica es retroalimentación negativa(corresponde con -b) y el signo menos es retroalimentación positiva(corresponde con +b)
+Clasificación según la relación de amortiguamiento
+si zeta > 1 es sobreamortiguado y corresponde a polos reales distintos
+si zeta = 1 es críticamente amortiguado y corresponde a por lo menos un par de polos reales e iguales, es mucho más veloz que el sobreamortiguado
+si zeta = 0 oscila indefinidamente, ya que la respuesta no se extingue, es marginalmente estable, están sobre el eje jw(es oscilatorio permanente, sería un on off con banda muerta)
+si 0 < zeta < 1 es subamortiguado y corresponde a valores con polos complejos
+entre 0,4 y 0,8 es un valor óptimo para zeta, ya que menores a 0,4 tiene un sobrepico muy grande(tiene una ganancia muy grande o banda proporcional muy chica) y mayores a 0,8 responde lentamente porque se aproxima a zeta = 1
+Tiempos de respuesta y estados del sistema
+el tiempo de retardo es un valor de referencia, no se calcula ni se demuestra
+el tiempo de crecimiento es el tiempo que le toma alcanzar el valor deseado por primera vez, en este punto la derivada de y(t)=0
+el tiempo pico es el tiempo que le toma alcanzar el máximo absoluto o sobrepico(este valor máximo es la frecuencia máxima a la cual puede oscilar el sistema, más allá de este valor, se rompe)
+el sistema tiene 2 estados, el transitorio, todo lo que está antes del tiempo de establecimiento, y el estacionario(aquí podemos decir que el sistema alcanzó la estabilidad) todo lo que está después del tiempo de establecimiento
+el tiempo que determina cuando el sistema es estable o no es el tiempo de establecimiento
+los sistemas de primer orden son críticamente amortiguado a sobreamortiguado, si tienen tiempo de establecimiento pero solamente por defecto, no tienen tiempo de crecimiento, pico ni sobrepico, por eso estudiamos de segundo orden subamortiguados
+lo que hace que una onda se amortigue es una exponencial decreciente
+a medida de que yo pido más exactitud el tiempo de establecimiento esta mas lejo del origen
+ver el amortiguamiento para mayor menor e igual a 0,9
