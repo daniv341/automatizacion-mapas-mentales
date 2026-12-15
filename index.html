@@ -1753,8 +1753,12 @@
   .eng-engranaje {
     position: absolute;
     aspect-ratio: 1;
-    transform: translate(-50%, -50%) rotate(var(--ang, 0deg));
+    left: var(--x);
+    top: var(--y);
+    width: var(--d);
+    transform: translate(-50%, -50%) rotate(calc(var(--ang, 0deg) + var(--giro, 0deg)));
     will-change: transform;
+    pointer-events: none;
   }
   .eng-forma {
     position: absolute;
@@ -1783,14 +1787,15 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 28px;
-    height: 28px;
-    width: 5.6cqw;
-    height: 5.6cqw;
+    width: 40px;
+    height: 40px;
+    width: 7.8cqw;
+    height: 7.8cqw;
+    pointer-events: auto;
     border-radius: 50%;
-    transform: translate(-50%, -50%) rotate(calc(-1 * var(--ang, 0deg)));
-    font-size: 14px;
-    font-size: 3cqw;
+    transform: translate(-50%, -50%) rotate(calc(-1 * (var(--ang, 0deg) + var(--giro, 0deg))));
+    font-size: 20px;
+    font-size: 4.2cqw;
     font-weight: 700;
     font-variant-numeric: tabular-nums;
     line-height: 1;
@@ -1805,6 +1810,26 @@
   .eng-num.acierto {
     color: #3dff8a;
     text-shadow: 0 0 8px rgba(61, 255, 138, 0.9);
+  }
+
+  /* Celular en vertical: los engranajes se acomodan uno arriba y dos abajo */
+  @media (max-width: 600px) and (orientation: portrait) {
+    .eng-escena {
+      --giro: 90deg;
+      aspect-ratio: 70 / 100;
+      width: min(100%, 58vh);
+      width: min(100%, 58svh);
+    }
+    .eng-engranaje {
+      left: var(--x-v);
+      top: var(--y-v);
+      width: var(--d-v);
+    }
+    .eng-num {
+      width: 11.2cqw;
+      height: 11.2cqw;
+      font-size: 6cqw;
+    }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -6478,9 +6503,13 @@
     ENG_ENGRANAJES.forEach((g) => {
       const caja = minijuegoCrear('div', 'eng-engranaje');
       const fase = engFaseInicial(g);
-      caja.style.left = g.x + '%';
-      caja.style.top = g.y + '%';
-      caja.style.width = g.d + '%';
+      caja.style.setProperty('--x', g.x + '%');
+      caja.style.setProperty('--y', g.y + '%');
+      caja.style.setProperty('--d', g.d + '%');
+      // Misma disposición girada 90° (para pantallas verticales)
+      caja.style.setProperty('--x-v', (100 - g.y) + '%');
+      caja.style.setProperty('--y-v', g.x + '%');
+      caja.style.setProperty('--d-v', (g.d / 0.7).toFixed(2) + '%');
       caja.style.setProperty('--neon', g.color);
       caja.style.setProperty('--ang', fase + 'deg');
       caja.appendChild(engCrearSvg(g));
@@ -6570,6 +6599,9 @@
     };
     minijuegoPanel('eng', 'ronda');
     engConstruir(engRonda);
+    if (window.matchMedia('(max-width: 600px) and (orientation: portrait)').matches) {
+      document.getElementById('eng-ronda').scrollIntoView({ block: 'start' });
+    }
     engMarcarObjetivo();
     engActualizarHud();
     engRonda.timerHud = setInterval(() => {
